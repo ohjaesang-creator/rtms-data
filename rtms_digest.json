@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T10:38:06+09:00",
+ "generated_at": "2026-12-14T10:36:29+09:00",
  "status": "OK",
  "period": {
   "from": "202607",
@@ -440,9 +440,9 @@
     "max_man": 100250,
     "p25_man": 57000.0,
     "p75_man": 67200.0,
-    "rent_count": 114,
-    "rent_median_man": 29250.0,
-    "jeonse_ratio_pct": 46.0,
+    "rent_count": 117,
+    "rent_median_man": 29000.0,
+    "jeonse_ratio_pct": 45.6,
     "jeonse_ratio_pooled_warning": null,
     "jeonse_ratio_recent_pct": 45.6,
     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -450,7 +450,7 @@
      48,
      70
     ],
-    "gap_man": 34350.0,
+    "gap_man": 34600.0,
     "gap_recent_man": 35150.0,
     "median_excl_unregistered_man": 63000.0,
     "fair_band_man": [
@@ -524,9 +524,9 @@
       "min_man": 49000,
       "max_man": 69000,
       "p25_man": 51500.0,
-      "rent_count": 21,
-      "rent_median_man": 30000.0,
-      "jeonse_ratio_pct": 46.9,
+      "rent_count": 24,
+      "rent_median_man": 29500.0,
+      "jeonse_ratio_pct": 46.1,
       "small_sample": false
      },
      {
@@ -1671,14 +1671,14 @@
    },
    "all_84": {
     "label": "세종시 전체 84㎡대",
-    "count": 883,
+    "count": 886,
     "small_sample": false,
     "median_man": 59800.0,
     "min_man": 12000,
     "max_man": 128000,
     "p25_man": 50000.0,
     "p75_man": 69500.0,
-    "rent_count": 1408,
+    "rent_count": 1428,
     "rent_median_man": 27000.0,
     "jeonse_ratio_pct": 45.2,
     "jeonse_ratio_pooled_warning": null,
@@ -1686,7 +1686,7 @@
     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
     "jeonse_recent_sample": [
      570,
-     807
+     808
     ],
     "gap_man": 32800.0,
     "gap_recent_man": 33550.0,
@@ -1699,7 +1699,7 @@
      50830,
      53820
     ],
-    "unregistered_count": 576,
+    "unregistered_count": 579,
     "corporate_deal_count": 3,
     "monthly": [
      {
@@ -1736,9 +1736,9 @@
       "min_man": 19500,
       "max_man": 119000,
       "p25_man": 52000.0,
-      "rent_count": 231,
-      "rent_median_man": 27000.0,
-      "jeonse_ratio_pct": 43.9,
+      "rent_count": 232,
+      "rent_median_man": 27150.0,
+      "jeonse_ratio_pct": 44.1,
       "small_sample": false
      },
      {
@@ -1757,27 +1757,27 @@
      {
       "month": "202611",
       "complete": false,
-      "count": 184,
-      "median_man": 59550.0,
+      "count": 186,
+      "median_man": 59800.0,
       "min_man": 15900,
       "max_man": 111000,
       "p25_man": 49000.0,
-      "rent_count": 276,
-      "rent_median_man": 28350.0,
-      "jeonse_ratio_pct": 47.6,
+      "rent_count": 286,
+      "rent_median_man": 28000.0,
+      "jeonse_ratio_pct": 46.8,
       "small_sample": false
      },
      {
       "month": "202612",
       "complete": false,
-      "count": 26,
-      "median_man": 52600.0,
+      "count": 27,
+      "median_man": 52700.0,
       "min_man": 25000,
       "max_man": 88000,
-      "p25_man": 45725.0,
-      "rent_count": 82,
-      "rent_median_man": 28175.0,
-      "jeonse_ratio_pct": 53.6,
+      "p25_man": 45750.0,
+      "rent_count": 91,
+      "rent_median_man": 28000.0,
+      "jeonse_ratio_pct": 53.1,
       "small_sample": false
      }
     ],
@@ -16115,6 +16115,23 @@
       "land_leasehold": "N"
      },
      {
+      "date": "2026-11-27",
+      "ym": "202611",
+      "apt": "새샘마을9단지(중흥S클래스리버뷰)",
+      "dong": "소담동",
+      "area_m2": 84.9779,
+      "floor": "22",
+      "price_man": 72000,
+      "deal_type": "중개거래",
+      "build_year": "2016",
+      "dong_bldg": "",
+      "registered": false,
+      "rgst_date": "",
+      "seller_type": "개인",
+      "buyer_type": "개인",
+      "land_leasehold": "N"
+     },
+     {
       "date": "2026-11-28",
       "ym": "202611",
       "apt": "가락마을16단지(에듀그린)",
@@ -16175,6 +16192,23 @@
       "price_man": 55200,
       "deal_type": "중개거래",
       "build_year": "2011",
+      "dong_bldg": "",
+      "registered": false,
+      "rgst_date": "",
+      "seller_type": "개인",
+      "buyer_type": "개인",
+      "land_leasehold": "N"
+     },
+     {
+      "date": "2026-11-28",
+      "ym": "202611",
+      "apt": "새뜸마을2단지(메이저시티)",
+      "dong": "새롬동",
+      "area_m2": 84.9645,
+      "floor": "10",
+      "price_man": 73000,
+      "deal_type": "중개거래",
+      "build_year": "2017",
       "dong_bldg": "",
       "registered": false,
       "rgst_date": "",
@@ -16787,6 +16821,23 @@
       "price_man": 62500,
       "deal_type": "중개거래",
       "build_year": "2018",
+      "dong_bldg": "",
+      "registered": false,
+      "rgst_date": "",
+      "seller_type": "개인",
+      "buyer_type": "개인",
+      "land_leasehold": "N"
+     },
+     {
+      "date": "2026-12-10",
+      "ym": "202612",
+      "apt": "범지기마을1단지(한양수자인에듀센텀)",
+      "dong": "아름동",
+      "area_m2": 84.914,
+      "floor": "11",
+      "price_man": 63000,
+      "deal_type": "중개거래",
+      "build_year": "2015",
       "dong_bldg": "",
       "registered": false,
       "rgst_date": "",
@@ -18464,14 +18515,14 @@
    },
    "all_84": {
     "label": "흥덕구 전체 84㎡대",
-    "count": 573,
+    "count": 575,
     "small_sample": false,
     "median_man": 42000.0,
     "min_man": 9500,
     "max_man": 95000,
     "p25_man": 32000.0,
     "p75_man": 54000.0,
-    "rent_count": 492,
+    "rent_count": 496,
     "rent_median_man": 32900.0,
     "jeonse_ratio_pct": 78.3,
     "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
@@ -18492,7 +18543,7 @@
      35700,
      37800
     ],
-    "unregistered_count": 333,
+    "unregistered_count": 335,
     "corporate_deal_count": 7,
     "monthly": [
      {
@@ -18550,12 +18601,12 @@
      {
       "month": "202611",
       "complete": false,
-      "count": 147,
+      "count": 148,
       "median_man": 51000.0,
       "min_man": 13900,
       "max_man": 95000,
-      "p25_man": 36750.0,
-      "rent_count": 183,
+      "p25_man": 36375.0,
+      "rent_count": 185,
       "rent_median_man": 32900.0,
       "jeonse_ratio_pct": 64.5,
       "small_sample": false
@@ -18563,14 +18614,14 @@
      {
       "month": "202612",
       "complete": false,
-      "count": 21,
-      "median_man": 36300.0,
+      "count": 22,
+      "median_man": 38150.0,
       "min_man": 9500,
       "max_man": 71500,
       "p25_man": 31500.0,
-      "rent_count": 14,
+      "rent_count": 16,
       "rent_median_man": 34500.0,
-      "jeonse_ratio_pct": 95.0,
+      "jeonse_ratio_pct": 90.4,
       "small_sample": false
      }
     ],
@@ -26246,6 +26297,23 @@
      {
       "date": "2026-11-10",
       "ym": "202611",
+      "apt": "신라",
+      "dong": "가경동",
+      "area_m2": 84.87,
+      "floor": "7",
+      "price_man": 18900,
+      "deal_type": "중개거래",
+      "build_year": "1993",
+      "dong_bldg": "",
+      "registered": false,
+      "rgst_date": "",
+      "seller_type": "개인",
+      "buyer_type": "개인",
+      "land_leasehold": "N"
+     },
+     {
+      "date": "2026-11-10",
+      "ym": "202611",
       "apt": "가로수마을한라비발디",
       "dong": "가경동",
       "area_m2": 84.977,
@@ -28333,6 +28401,23 @@
       "seller_type": "개인",
       "buyer_type": "개인",
       "land_leasehold": "N"
+     },
+     {
+      "date": "2026-12-11",
+      "ym": "202612",
+      "apt": "오송역동아라이크텐",
+      "dong": "오송읍 봉산리",
+      "area_m2": 84.9919,
+      "floor": "8",
+      "price_man": 46400,
+      "deal_type": "중개거래",
+      "build_year": "2020",
+      "dong_bldg": "",
+      "registered": false,
+      "rgst_date": "",
+      "seller_type": "개인",
+      "buyer_type": "개인",
+      "land_leasehold": "N"
      }
     ]
    }
@@ -28341,24 +28426,24 @@
    "region": "서울특별시",
    "overall": {
     "label": "서울특별시 전체 84㎡대",
-    "count": 2346,
+    "count": 2355,
     "small_sample": false,
     "median_man": 88000.0,
     "min_man": 32000,
     "max_man": 200000,
     "p25_man": 73000.0,
-    "p75_man": 110650.0,
-    "rent_count": 3329,
-    "rent_median_man": 54638.0,
-    "jeonse_ratio_pct": 62.1,
+    "p75_man": 110750.0,
+    "rent_count": 3362,
+    "rent_median_man": 54795.0,
+    "jeonse_ratio_pct": 62.3,
     "jeonse_ratio_pooled_warning": null,
     "jeonse_ratio_recent_pct": 62.5,
     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
     "jeonse_recent_sample": [
      1325,
-     1792
+     1796
     ],
-    "gap_man": 33362.0,
+    "gap_man": 33205.0,
     "gap_recent_man": 33000.0,
     "median_excl_unregistered_man": 85800.0,
     "fair_band_man": [
@@ -28369,7 +28454,7 @@
      74800,
      79200
     ],
-    "unregistered_count": 1027,
+    "unregistered_count": 1036,
     "corporate_deal_count": 10,
     "monthly": [
      {
@@ -28406,7 +28491,7 @@
       "min_man": 32000,
       "max_man": 193000,
       "p25_man": 72000.0,
-      "rent_count": 635,
+      "rent_count": 637,
       "rent_median_man": 52000.0,
       "jeonse_ratio_pct": 60.1,
       "small_sample": false
@@ -28419,7 +28504,7 @@
       "min_man": 34000,
       "max_man": 197000,
       "p25_man": 75000.0,
-      "rent_count": 582,
+      "rent_count": 584,
       "rent_median_man": 59000.0,
       "jeonse_ratio_pct": 64.1,
       "small_sample": false
@@ -28427,27 +28512,27 @@
      {
       "month": "202611",
       "complete": false,
-      "count": 313,
-      "median_man": 89500.0,
+      "count": 319,
+      "median_man": 89300.0,
       "min_man": 43500,
       "max_man": 191000,
       "p25_man": 73500.0,
-      "rent_count": 599,
-      "rent_median_man": 55650.0,
-      "jeonse_ratio_pct": 62.2,
+      "rent_count": 613,
+      "rent_median_man": 56000.0,
+      "jeonse_ratio_pct": 62.7,
       "small_sample": false
      },
      {
       "month": "202612",
       "complete": false,
-      "count": 36,
-      "median_man": 85000.0,
+      "count": 39,
+      "median_man": 86000.0,
       "min_man": 43000,
       "max_man": 154000,
-      "p25_man": 72900.0,
-      "rent_count": 170,
-      "rent_median_man": 48650.0,
-      "jeonse_ratio_pct": 57.2,
+      "p25_man": 73600.0,
+      "rent_count": 185,
+      "rent_median_man": 50400.0,
+      "jeonse_ratio_pct": 58.6,
       "small_sample": false
      }
     ],
@@ -28473,35 +28558,35 @@
    "by_region": [
     {
      "label": "노원구",
-     "count": 518,
+     "count": 520,
      "small_sample": false,
-     "median_man": 84500.0,
+     "median_man": 84250.0,
      "min_man": 42000,
      "max_man": 146000,
      "p25_man": 70000.0,
      "p75_man": 100000.0,
-     "rent_count": 530,
+     "rent_count": 531,
      "rent_median_man": 55000.0,
-     "jeonse_ratio_pct": 65.1,
+     "jeonse_ratio_pct": 65.3,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 64.7,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       303,
-      295
+      294
      ],
-     "gap_man": 29500.0,
+     "gap_man": 29250.0,
      "gap_recent_man": 29862.0,
      "median_excl_unregistered_man": 82800.0,
      "fair_band_man": [
-      76050,
-      80275
+      75825,
+      80038
      ],
      "bargain_band_man": [
-      71825,
-      76050
+      71612,
+      75825
      ],
-     "unregistered_count": 219,
+     "unregistered_count": 221,
      "corporate_deal_count": 3,
      "monthly": [
       {
@@ -28551,15 +28636,15 @@
        "min_man": 53600,
        "max_man": 146000,
        "p25_man": 72000.0,
-       "rent_count": 109,
-       "rent_median_man": 56000.0,
-       "jeonse_ratio_pct": 63.9,
+       "rent_count": 108,
+       "rent_median_man": 56500.0,
+       "jeonse_ratio_pct": 64.4,
        "small_sample": false
       },
       {
        "month": "202611",
        "complete": false,
-       "count": 75,
+       "count": 77,
        "median_man": 85000.0,
        "min_man": 62000,
        "max_man": 139500,
@@ -28577,9 +28662,9 @@
        "min_man": 57000,
        "max_man": 123500,
        "p25_man": 80625.0,
-       "rent_count": 24,
-       "rent_median_man": 55500.0,
-       "jeonse_ratio_pct": 64.2,
+       "rent_count": 26,
+       "rent_median_man": 57500.0,
+       "jeonse_ratio_pct": 66.5,
        "small_sample": false
       }
      ],
@@ -28594,7 +28679,7 @@
       ],
       "price_change_pct": 6.6,
       "count_change_pct": -25.8,
-      "jeonse_ratio_change_pp": -1.8,
+      "jeonse_ratio_change_pp": -1.3,
       "p25_change_pct": 5.3,
       "min_change_pct": 3.3,
       "small_sample_months": []
@@ -28613,17 +28698,17 @@
      "max_man": 189000,
      "p25_man": 73000.0,
      "p75_man": 107000.0,
-     "rent_count": 433,
-     "rent_median_man": 52000.0,
-     "jeonse_ratio_pct": 61.9,
+     "rent_count": 436,
+     "rent_median_man": 52500.0,
+     "jeonse_ratio_pct": 62.5,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 62.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       206,
-      249
+      250
      ],
-     "gap_man": 32000.0,
+     "gap_man": 31500.0,
      "gap_recent_man": 31400.0,
      "median_excl_unregistered_man": 82500.0,
      "fair_band_man": [
@@ -28671,9 +28756,9 @@
        "min_man": 37000,
        "max_man": 162000,
        "p25_man": 71275.0,
-       "rent_count": 69,
-       "rent_median_man": 52000.0,
-       "jeonse_ratio_pct": 63.1,
+       "rent_count": 70,
+       "rent_median_man": 52250.0,
+       "jeonse_ratio_pct": 63.4,
        "small_sample": false
       },
       {
@@ -28697,9 +28782,9 @@
        "min_man": 50000,
        "max_man": 165000,
        "p25_man": 79000.0,
-       "rent_count": 72,
-       "rent_median_man": 55500.0,
-       "jeonse_ratio_pct": 64.7,
+       "rent_count": 73,
+       "rent_median_man": 55000.0,
+       "jeonse_ratio_pct": 64.1,
        "small_sample": false
       },
       {
@@ -28710,9 +28795,9 @@
        "min_man": 43000,
        "max_man": 124000,
        "p25_man": 76750.0,
-       "rent_count": 15,
-       "rent_median_man": 50000.0,
-       "jeonse_ratio_pct": 57.9,
+       "rent_count": 16,
+       "rent_median_man": 52000.0,
+       "jeonse_ratio_pct": 60.2,
        "small_sample": false
       }
      ],
@@ -28746,18 +28831,18 @@
      "max_man": 159000,
      "p25_man": 74000.0,
      "p75_man": 92000.0,
-     "rent_count": 315,
-     "rent_median_man": 51000.0,
-     "jeonse_ratio_pct": 61.1,
+     "rent_count": 322,
+     "rent_median_man": 50700.0,
+     "jeonse_ratio_pct": 60.7,
      "jeonse_ratio_pooled_warning": null,
-     "jeonse_ratio_recent_pct": 60.9,
+     "jeonse_ratio_recent_pct": 60.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       154,
-      171
+      172
      ],
-     "gap_man": 32500.0,
-     "gap_recent_man": 32400.0,
+     "gap_man": 32800.0,
+     "gap_recent_man": 32600.0,
      "median_excl_unregistered_man": 82850.0,
      "fair_band_man": [
       75150,
@@ -28817,7 +28902,7 @@
        "min_man": 48000,
        "max_man": 159000,
        "p25_man": 76350.0,
-       "rent_count": 51,
+       "rent_count": 52,
        "rent_median_man": 55000.0,
        "jeonse_ratio_pct": 64.0,
        "small_sample": false
@@ -28830,9 +28915,9 @@
        "min_man": 61800,
        "max_man": 130000,
        "p25_man": 74000.0,
-       "rent_count": 44,
-       "rent_median_man": 52500.0,
-       "jeonse_ratio_pct": 63.3,
+       "rent_count": 47,
+       "rent_median_man": 52000.0,
+       "jeonse_ratio_pct": 62.7,
        "small_sample": false
       },
       {
@@ -28843,7 +28928,7 @@
        "min_man": 55100,
        "max_man": 154000,
        "p25_man": 69275.0,
-       "rent_count": 12,
+       "rent_count": 15,
        "rent_median_man": 55000.0,
        "jeonse_ratio_pct": 61.1,
        "small_sample": true
@@ -28872,35 +28957,35 @@
     },
     {
      "label": "강북구",
-     "count": 186,
+     "count": 187,
      "small_sample": false,
-     "median_man": 84650.0,
+     "median_man": 84500.0,
      "min_man": 46000,
      "max_man": 144000,
      "p25_man": 68000.0,
-     "p75_man": 100750.0,
-     "rent_count": 205,
-     "rent_median_man": 51450.0,
-     "jeonse_ratio_pct": 60.8,
+     "p75_man": 100500.0,
+     "rent_count": 207,
+     "rent_median_man": 51000.0,
+     "jeonse_ratio_pct": 60.4,
      "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
-     "jeonse_ratio_recent_pct": 64.3,
+     "jeonse_ratio_recent_pct": 63.9,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       107,
-      118
+      119
      ],
-     "gap_man": 33200.0,
-     "gap_recent_man": 30200.0,
+     "gap_man": 33500.0,
+     "gap_recent_man": 30500.0,
      "median_excl_unregistered_man": 79000.0,
      "fair_band_man": [
-      76185,
-      80418
+      76050,
+      80275
      ],
      "bargain_band_man": [
-      71952,
-      76185
+      71825,
+      76050
      ],
-     "unregistered_count": 85,
+     "unregistered_count": 86,
      "corporate_deal_count": 0,
      "monthly": [
       {
@@ -28937,9 +29022,9 @@
        "min_man": 46000,
        "max_man": 121500,
        "p25_man": 64700.0,
-       "rent_count": 45,
-       "rent_median_man": 52500.0,
-       "jeonse_ratio_pct": 68.6,
+       "rent_count": 46,
+       "rent_median_man": 51750.0,
+       "jeonse_ratio_pct": 67.6,
        "small_sample": false
       },
       {
@@ -28958,7 +29043,7 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 28,
+       "count": 29,
        "median_man": 90000.0,
        "min_man": 49000,
        "max_man": 144000,
@@ -28976,9 +29061,9 @@
        "min_man": 53000,
        "max_man": 84500,
        "p25_man": 68500.0,
-       "rent_count": 7,
-       "rent_median_man": 52000.0,
-       "jeonse_ratio_pct": 61.9,
+       "rent_count": 8,
+       "rent_median_man": 49625.0,
+       "jeonse_ratio_pct": 59.1,
        "small_sample": true
       }
      ],
@@ -29005,16 +29090,16 @@
     },
     {
      "label": "관악구",
-     "count": 208,
+     "count": 209,
      "small_sample": false,
-     "median_man": 93850.0,
+     "median_man": 94000.0,
      "min_man": 49700,
      "max_man": 169500,
      "p25_man": 73000.0,
      "p75_man": 122000.0,
-     "rent_count": 295,
+     "rent_count": 297,
      "rent_median_man": 60000.0,
-     "jeonse_ratio_pct": 63.9,
+     "jeonse_ratio_pct": 63.8,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 65.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -29022,18 +29107,18 @@
       111,
       152
      ],
-     "gap_man": 33850.0,
+     "gap_man": 34000.0,
      "gap_recent_man": 32500.0,
      "median_excl_unregistered_man": 94900.0,
      "fair_band_man": [
-      84465,
-      89158
+      84600,
+      89300
      ],
      "bargain_band_man": [
-      79772,
-      84465
+      79900,
+      84600
      ],
-     "unregistered_count": 96,
+     "unregistered_count": 97,
      "corporate_deal_count": 0,
      "monthly": [
       {
@@ -29091,14 +29176,14 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 28,
-       "median_man": 81500.0,
+       "count": 29,
+       "median_man": 82000.0,
        "min_man": 53500,
        "max_man": 134000,
        "p25_man": 70000.0,
        "rent_count": 58,
        "rent_median_man": 60000.0,
-       "jeonse_ratio_pct": 73.6,
+       "jeonse_ratio_pct": 73.2,
        "small_sample": false
       },
       {
@@ -29109,9 +29194,9 @@
        "min_man": 59000,
        "max_man": 114000,
        "p25_man": 67250.0,
-       "rent_count": 12,
-       "rent_median_man": 60000.0,
-       "jeonse_ratio_pct": 83.8,
+       "rent_count": 14,
+       "rent_median_man": 61000.0,
+       "jeonse_ratio_pct": 85.2,
        "small_sample": true
       }
      ],
@@ -29138,16 +29223,16 @@
     },
     {
      "label": "성북구",
-     "count": 360,
+     "count": 362,
      "small_sample": false,
-     "median_man": 103000.0,
+     "median_man": 102850.0,
      "min_man": 32000,
      "max_man": 200000,
-     "p25_man": 82950.0,
+     "p25_man": 83000.0,
      "p75_man": 124500.0,
-     "rent_count": 537,
+     "rent_count": 550,
      "rent_median_man": 63000.0,
-     "jeonse_ratio_pct": 61.2,
+     "jeonse_ratio_pct": 61.3,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 59.8,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -29155,18 +29240,18 @@
       196,
       307
      ],
-     "gap_man": 40000.0,
+     "gap_man": 39850.0,
      "gap_recent_man": 41750.0,
      "median_excl_unregistered_man": 100000.0,
      "fair_band_man": [
-      92700,
-      97850
+      92565,
+      97708
      ],
      "bargain_band_man": [
-      87550,
-      92700
+      87422,
+      92565
      ],
-     "unregistered_count": 158,
+     "unregistered_count": 160,
      "corporate_deal_count": 2,
      "monthly": [
       {
@@ -29229,7 +29314,7 @@
        "min_man": 59000,
        "max_man": 157000,
        "p25_man": 92000.0,
-       "rent_count": 95,
+       "rent_count": 103,
        "rent_median_man": 65000.0,
        "jeonse_ratio_pct": 61.9,
        "small_sample": false
@@ -29237,14 +29322,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 5,
-       "median_man": 86000.0,
+       "count": 7,
+       "median_man": 86500.0,
        "min_man": 85000,
        "max_man": 125000,
        "p25_man": 86000.0,
-       "rent_count": 25,
-       "rent_median_man": 70000.0,
-       "jeonse_ratio_pct": 81.4,
+       "rent_count": 30,
+       "rent_median_man": 69125.0,
+       "jeonse_ratio_pct": 79.9,
        "small_sample": false
       }
      ],
@@ -29271,14 +29356,14 @@
     },
     {
      "label": "은평구",
-     "count": 443,
+     "count": 446,
      "small_sample": false,
      "median_man": 95000.0,
      "min_man": 34000,
      "max_man": 195000,
-     "p25_man": 72750.0,
-     "p75_man": 118250.0,
-     "rent_count": 1014,
+     "p25_man": 73000.0,
+     "p75_man": 118375.0,
+     "rent_count": 1019,
      "rent_median_man": 46956.0,
      "jeonse_ratio_pct": 49.4,
      "jeonse_ratio_pooled_warning": null,
@@ -29286,7 +29371,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       248,
-      500
+      502
      ],
      "gap_man": 48044.0,
      "gap_recent_man": 49350.0,
@@ -29299,7 +29384,7 @@
       80750,
       85500
      ],
-     "unregistered_count": 199,
+     "unregistered_count": 202,
      "corporate_deal_count": 2,
      "monthly": [
       {
@@ -29349,7 +29434,7 @@
        "min_man": 34000,
        "max_man": 195000,
        "p25_man": 74825.0,
-       "rent_count": 111,
+       "rent_count": 113,
        "rent_median_man": 63000.0,
        "jeonse_ratio_pct": 64.1,
        "small_sample": false
@@ -29357,12 +29442,12 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 63,
+       "count": 65,
        "median_man": 100000.0,
        "min_man": 43500,
        "max_man": 191000,
        "p25_man": 69500.0,
-       "rent_count": 204,
+       "rent_count": 206,
        "rent_median_man": 46956.0,
        "jeonse_ratio_pct": 47.0,
        "small_sample": false
@@ -29370,14 +29455,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 6,
-       "median_man": 82250.0,
+       "count": 7,
+       "median_man": 90000.0,
        "min_man": 68000,
-       "max_man": 104000,
-       "p25_man": 70900.0,
-       "rent_count": 75,
+       "max_man": 118000,
+       "p25_man": 72100.0,
+       "rent_count": 76,
        "rent_median_man": 46956.0,
-       "jeonse_ratio_pct": 57.1,
+       "jeonse_ratio_pct": 52.2,
        "small_sample": false
       }
      ],
@@ -29406,52 +29491,52 @@
    "gap_rank": [
     {
      "name": "노원구",
-     "gap_man": 29500.0,
-     "jeonse_ratio_pct": 65.1,
-     "median_man": 84500.0,
-     "count": 518
+     "gap_man": 29250.0,
+     "jeonse_ratio_pct": 65.3,
+     "median_man": 84250.0,
+     "count": 520
     },
     {
      "name": "구로구",
-     "gap_man": 32000.0,
-     "jeonse_ratio_pct": 61.9,
+     "gap_man": 31500.0,
+     "jeonse_ratio_pct": 62.5,
      "median_man": 84000.0,
      "count": 370
     },
     {
      "name": "중랑구",
-     "gap_man": 32500.0,
-     "jeonse_ratio_pct": 61.1,
+     "gap_man": 32800.0,
+     "jeonse_ratio_pct": 60.7,
      "median_man": 83500.0,
      "count": 261
     },
     {
      "name": "강북구",
-     "gap_man": 33200.0,
-     "jeonse_ratio_pct": 60.8,
-     "median_man": 84650.0,
-     "count": 186
+     "gap_man": 33500.0,
+     "jeonse_ratio_pct": 60.4,
+     "median_man": 84500.0,
+     "count": 187
     },
     {
      "name": "관악구",
-     "gap_man": 33850.0,
-     "jeonse_ratio_pct": 63.9,
-     "median_man": 93850.0,
-     "count": 208
+     "gap_man": 34000.0,
+     "jeonse_ratio_pct": 63.8,
+     "median_man": 94000.0,
+     "count": 209
     },
     {
      "name": "성북구",
-     "gap_man": 40000.0,
-     "jeonse_ratio_pct": 61.2,
-     "median_man": 103000.0,
-     "count": 360
+     "gap_man": 39850.0,
+     "jeonse_ratio_pct": 61.3,
+     "median_man": 102850.0,
+     "count": 362
     },
     {
      "name": "은평구",
      "gap_man": 48044.0,
      "jeonse_ratio_pct": 49.4,
      "median_man": 95000.0,
-     "count": 443
+     "count": 446
     }
    ]
   },
@@ -29459,14 +29544,14 @@
    "region": "경기도",
    "overall": {
     "label": "경기도 전체 84㎡대",
-    "count": 20893,
+    "count": 21001,
     "small_sample": false,
     "median_man": 55500.0,
     "min_man": 8960,
     "max_man": 285000,
     "p25_man": 40000.0,
     "p75_man": 77500.0,
-    "rent_count": 22672,
+    "rent_count": 22919,
     "rent_median_man": 39000.0,
     "jeonse_ratio_pct": 70.3,
     "jeonse_ratio_pooled_warning": null,
@@ -29474,7 +29559,7 @@
     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
     "jeonse_recent_sample": [
      11936,
-     13076
+     13113
     ],
     "gap_man": 16500.0,
     "gap_recent_man": 17000.0,
@@ -29487,7 +29572,7 @@
      47175,
      49950
     ],
-    "unregistered_count": 10337,
+    "unregistered_count": 10445,
     "corporate_deal_count": 208,
     "monthly": [
      {
@@ -29498,7 +29583,7 @@
       "min_man": 8960,
       "max_man": 280000,
       "p25_man": 42000.0,
-      "rent_count": 4680,
+      "rent_count": 4681,
       "rent_median_man": 38000.0,
       "jeonse_ratio_pct": 65.5,
       "small_sample": false
@@ -29511,7 +29596,7 @@
       "min_man": 12200,
       "max_man": 273000,
       "p25_man": 40300.0,
-      "rent_count": 4104,
+      "rent_count": 4107,
       "rent_median_man": 38850.0,
       "jeonse_ratio_pct": 71.9,
       "small_sample": false
@@ -29524,7 +29609,7 @@
       "min_man": 12000,
       "max_man": 285000,
       "p25_man": 40000.0,
-      "rent_count": 4208,
+      "rent_count": 4227,
       "rent_median_man": 36000.0,
       "jeonse_ratio_pct": 66.7,
       "small_sample": false
@@ -29537,7 +29622,7 @@
       "min_man": 11900,
       "max_man": 280000,
       "p25_man": 40000.0,
-      "rent_count": 4764,
+      "rent_count": 4779,
       "rent_median_man": 40000.0,
       "jeonse_ratio_pct": 71.4,
       "small_sample": false
@@ -29545,12 +29630,12 @@
      {
       "month": "202611",
       "complete": false,
-      "count": 3540,
+      "count": 3556,
       "median_man": 56000.0,
       "min_man": 11000,
       "max_man": 266000,
       "p25_man": 39500.0,
-      "rent_count": 3891,
+      "rent_count": 3954,
       "rent_median_man": 40000.0,
       "jeonse_ratio_pct": 71.4,
       "small_sample": false
@@ -29558,14 +29643,14 @@
      {
       "month": "202612",
       "complete": false,
-      "count": 543,
-      "median_man": 48000.0,
+      "count": 635,
+      "median_man": 49000.0,
       "min_man": 10700,
       "max_man": 252000,
-      "p25_man": 36500.0,
-      "rent_count": 1025,
+      "p25_man": 36850.0,
+      "rent_count": 1171,
       "rent_median_man": 40000.0,
-      "jeonse_ratio_pct": 83.3,
+      "jeonse_ratio_pct": 81.6,
       "small_sample": false
      }
     ],
@@ -29591,16 +29676,16 @@
    "by_region": [
     {
      "label": "이천시",
-     "count": 372,
+     "count": 373,
      "small_sample": false,
      "median_man": 33000.0,
      "min_man": 8960,
      "max_man": 60000,
      "p25_man": 20000.0,
      "p75_man": 47000.0,
-     "rent_count": 425,
-     "rent_median_man": 26250.0,
-     "jeonse_ratio_pct": 79.5,
+     "rent_count": 428,
+     "rent_median_man": 26000.0,
+     "jeonse_ratio_pct": 78.8,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 77.2,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -29608,7 +29693,7 @@
       209,
       267
      ],
-     "gap_man": 6750.0,
+     "gap_man": 7000.0,
      "gap_recent_man": 7700.0,
      "median_excl_unregistered_man": 32000.0,
      "fair_band_man": [
@@ -29619,7 +29704,7 @@
       28050,
       29700
      ],
-     "unregistered_count": 145,
+     "unregistered_count": 146,
      "corporate_deal_count": 3,
      "monthly": [
       {
@@ -29682,22 +29767,22 @@
        "min_man": 14000,
        "max_man": 57000,
        "p25_man": 22900.0,
-       "rent_count": 63,
-       "rent_median_man": 26250.0,
-       "jeonse_ratio_pct": 78.8,
+       "rent_count": 64,
+       "rent_median_man": 26125.0,
+       "jeonse_ratio_pct": 78.4,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 18,
-       "median_man": 40600.0,
+       "count": 19,
+       "median_man": 36700.0,
        "min_man": 10700,
        "max_man": 56407,
-       "p25_man": 18750.0,
-       "rent_count": 9,
-       "rent_median_man": 30000.0,
-       "jeonse_ratio_pct": 73.9,
+       "p25_man": 19500.0,
+       "rent_count": 11,
+       "rent_median_man": 29400.0,
+       "jeonse_ratio_pct": 80.1,
        "small_sample": false
       }
      ],
@@ -29724,14 +29809,14 @@
     },
     {
      "label": "파주시",
-     "count": 938,
+     "count": 943,
      "small_sample": false,
      "median_man": 40000.0,
      "min_man": 14000,
      "max_man": 81500,
      "p25_man": 30000.0,
      "p75_man": 58000.0,
-     "rent_count": 1212,
+     "rent_count": 1227,
      "rent_median_man": 31500.0,
      "jeonse_ratio_pct": 78.8,
      "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
@@ -29752,7 +29837,7 @@
       34000,
       36000
      ],
-     "unregistered_count": 393,
+     "unregistered_count": 398,
      "corporate_deal_count": 17,
      "monthly": [
       {
@@ -29815,7 +29900,7 @@
        "min_man": 17800,
        "max_man": 81500,
        "p25_man": 30625.0,
-       "rent_count": 216,
+       "rent_count": 217,
        "rent_median_man": 32000.0,
        "jeonse_ratio_pct": 75.7,
        "small_sample": false
@@ -29823,14 +29908,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 32,
-       "median_man": 40750.0,
+       "count": 37,
+       "median_man": 41500.0,
        "min_man": 16500,
        "max_man": 78800,
-       "p25_man": 33200.0,
-       "rent_count": 68,
-       "rent_median_man": 33000.0,
-       "jeonse_ratio_pct": 81.0,
+       "p25_man": 34000.0,
+       "rent_count": 82,
+       "rent_median_man": 32775.0,
+       "jeonse_ratio_pct": 79.0,
        "small_sample": false
       }
      ],
@@ -29857,14 +29942,14 @@
     },
     {
      "label": "고양 일산서구",
-     "count": 395,
+     "count": 398,
      "small_sample": false,
      "median_man": 41000.0,
      "min_man": 21000,
      "max_man": 120000,
      "p25_man": 34000.0,
      "p75_man": 50000.0,
-     "rent_count": 504,
+     "rent_count": 510,
      "rent_median_man": 32150.0,
      "jeonse_ratio_pct": 78.4,
      "jeonse_ratio_pooled_warning": null,
@@ -29885,7 +29970,7 @@
       34850,
       36900
      ],
-     "unregistered_count": 198,
+     "unregistered_count": 201,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -29943,25 +30028,25 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 67,
-       "median_man": 41000.0,
+       "count": 68,
+       "median_man": 40900.0,
        "min_man": 25000,
        "max_man": 120000,
-       "p25_man": 35500.0,
-       "rent_count": 93,
+       "p25_man": 35000.0,
+       "rent_count": 94,
        "rent_median_man": 33000.0,
-       "jeonse_ratio_pct": 80.5,
+       "jeonse_ratio_pct": 80.7,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 10,
+       "count": 12,
        "median_man": 35850.0,
        "min_man": 26000,
        "max_man": 58000,
-       "p25_man": 31250.0,
-       "rent_count": 22,
+       "p25_man": 29875.0,
+       "rent_count": 27,
        "rent_median_man": 31500.0,
        "jeonse_ratio_pct": 87.9,
        "small_sample": false
@@ -29990,35 +30075,35 @@
     },
     {
      "label": "광주시",
-     "count": 762,
+     "count": 763,
      "small_sample": false,
-     "median_man": 41900.0,
+     "median_man": 42000.0,
      "min_man": 17000,
      "max_man": 105000,
-     "p25_man": 31350.0,
+     "p25_man": 31400.0,
      "p75_man": 59000.0,
-     "rent_count": 645,
-     "rent_median_man": 33000.0,
+     "rent_count": 651,
+     "rent_median_man": 33075.0,
      "jeonse_ratio_pct": 78.8,
      "jeonse_ratio_pooled_warning": null,
-     "jeonse_ratio_recent_pct": 77.1,
+     "jeonse_ratio_recent_pct": 77.0,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       445,
-      361
+      362
      ],
-     "gap_man": 8900.0,
-     "gap_recent_man": 9825.0,
+     "gap_man": 8925.0,
+     "gap_recent_man": 9862.5,
      "median_excl_unregistered_man": 41500.0,
      "fair_band_man": [
-      37710,
-      39805
+      37800,
+      39900
      ],
      "bargain_band_man": [
-      35615,
-      37710
+      35700,
+      37800
      ],
-     "unregistered_count": 365,
+     "unregistered_count": 366,
      "corporate_deal_count": 11,
      "monthly": [
       {
@@ -30068,9 +30153,9 @@
        "min_man": 18000,
        "max_man": 105000,
        "p25_man": 31500.0,
-       "rent_count": 119,
-       "rent_median_man": 34000.0,
-       "jeonse_ratio_pct": 86.1,
+       "rent_count": 120,
+       "rent_median_man": 33537.5,
+       "jeonse_ratio_pct": 84.9,
        "small_sample": false
       },
       {
@@ -30081,22 +30166,22 @@
        "min_man": 21000,
        "max_man": 100000,
        "p25_man": 30500.0,
-       "rent_count": 98,
-       "rent_median_man": 33000.0,
-       "jeonse_ratio_pct": 89.2,
+       "rent_count": 101,
+       "rent_median_man": 33600.0,
+       "jeonse_ratio_pct": 90.8,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 21,
-       "median_man": 45200.0,
+       "count": 22,
+       "median_man": 46850.0,
        "min_man": 22300,
        "max_man": 99500,
-       "p25_man": 33000.0,
-       "rent_count": 18,
-       "rent_median_man": 34125.0,
-       "jeonse_ratio_pct": 75.5,
+       "p25_man": 33250.0,
+       "rent_count": 20,
+       "rent_median_man": 34825.0,
+       "jeonse_ratio_pct": 74.3,
        "small_sample": false
       }
      ],
@@ -30111,7 +30196,7 @@
       ],
       "price_change_pct": -10.2,
       "count_change_pct": 1.8,
-      "jeonse_ratio_change_pp": 11.1,
+      "jeonse_ratio_change_pp": 9.9,
       "p25_change_pct": -1.6,
       "min_change_pct": 0.0,
       "small_sample_months": []
@@ -30123,25 +30208,25 @@
     },
     {
      "label": "의정부시",
-     "count": 776,
+     "count": 782,
      "small_sample": false,
      "median_man": 41500.0,
      "min_man": 14000,
      "max_man": 89500,
      "p25_man": 35000.0,
-     "p75_man": 53350.0,
-     "rent_count": 575,
-     "rent_median_man": 31500.0,
-     "jeonse_ratio_pct": 75.9,
-     "jeonse_ratio_pooled_warning": null,
-     "jeonse_ratio_recent_pct": 77.8,
+     "p75_man": 53500.0,
+     "rent_count": 589,
+     "rent_median_man": 31000.0,
+     "jeonse_ratio_pct": 74.7,
+     "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
+     "jeonse_ratio_recent_pct": 79.0,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       444,
-      330
+      333
      ],
-     "gap_man": 10000.0,
-     "gap_recent_man": 9250.0,
+     "gap_man": 10500.0,
+     "gap_recent_man": 8750.0,
      "median_excl_unregistered_man": 41000.0,
      "fair_band_man": [
       37350,
@@ -30151,7 +30236,7 @@
       35275,
       37350
      ],
-     "unregistered_count": 383,
+     "unregistered_count": 389,
      "corporate_deal_count": 4,
      "monthly": [
       {
@@ -30188,7 +30273,7 @@
        "min_man": 14000,
        "max_man": 87000,
        "p25_man": 35000.0,
-       "rent_count": 86,
+       "rent_count": 88,
        "rent_median_man": 33000.0,
        "jeonse_ratio_pct": 80.5,
        "small_sample": false
@@ -30201,9 +30286,9 @@
        "min_man": 23800,
        "max_man": 87500,
        "p25_man": 35000.0,
-       "rent_count": 125,
-       "rent_median_man": 35000.0,
-       "jeonse_ratio_pct": 85.2,
+       "rent_count": 126,
+       "rent_median_man": 34750.0,
+       "jeonse_ratio_pct": 84.5,
        "small_sample": false
       },
       {
@@ -30214,22 +30299,22 @@
        "min_man": 21000,
        "max_man": 89500,
        "p25_man": 35625.0,
-       "rent_count": 102,
-       "rent_median_man": 32000.0,
-       "jeonse_ratio_pct": 80.0,
+       "rent_count": 110,
+       "rent_median_man": 31500.0,
+       "jeonse_ratio_pct": 78.8,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 38,
-       "median_man": 36750.0,
+       "count": 44,
+       "median_man": 38650.0,
        "min_man": 19600,
        "max_man": 64500,
        "p25_man": 32500.0,
-       "rent_count": 24,
-       "rent_median_man": 30000.0,
-       "jeonse_ratio_pct": 81.6,
+       "rent_count": 27,
+       "rent_median_man": 31000.0,
+       "jeonse_ratio_pct": 80.2,
        "small_sample": false
       }
      ],
@@ -30244,7 +30329,7 @@
       ],
       "price_change_pct": -1.9,
       "count_change_pct": -2.4,
-      "jeonse_ratio_change_pp": 13.6,
+      "jeonse_ratio_change_pp": 12.9,
       "p25_change_pct": -2.1,
       "min_change_pct": 21.4,
       "small_sample_months": []
@@ -30256,14 +30341,14 @@
     },
     {
      "label": "오산시",
-     "count": 771,
+     "count": 773,
      "small_sample": false,
      "median_man": 42700.0,
      "min_man": 15900,
      "max_man": 84000,
-     "p25_man": 33550.0,
-     "p75_man": 49600.0,
-     "rent_count": 352,
+     "p25_man": 33400.0,
+     "p75_man": 49500.0,
+     "rent_count": 355,
      "rent_median_man": 31000.0,
      "jeonse_ratio_pct": 72.6,
      "jeonse_ratio_pooled_warning": null,
@@ -30284,7 +30369,7 @@
       36295,
       38430
      ],
-     "unregistered_count": 360,
+     "unregistered_count": 362,
      "corporate_deal_count": 13,
      "monthly": [
       {
@@ -30347,7 +30432,7 @@
        "min_man": 19300,
        "max_man": 84000,
        "p25_man": 33000.0,
-       "rent_count": 64,
+       "rent_count": 65,
        "rent_median_man": 34000.0,
        "jeonse_ratio_pct": 88.3,
        "small_sample": false
@@ -30355,14 +30440,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 21,
-       "median_man": 40000.0,
+       "count": 23,
+       "median_man": 38500.0,
        "min_man": 22500,
        "max_man": 50000,
-       "p25_man": 33800.0,
-       "rent_count": 11,
+       "p25_man": 31500.0,
+       "rent_count": 13,
        "rent_median_man": 33000.0,
-       "jeonse_ratio_pct": 82.5,
+       "jeonse_ratio_pct": 85.7,
        "small_sample": false
       }
      ],
@@ -30389,13 +30474,13 @@
     },
     {
      "label": "군포시",
-     "count": 383,
+     "count": 385,
      "small_sample": false,
      "median_man": 55200.0,
      "min_man": 32500,
      "max_man": 131000,
      "p25_man": 50000.0,
-     "p75_man": 63900.0,
+     "p75_man": 63800.0,
      "rent_count": 197,
      "rent_median_man": 43200.0,
      "jeonse_ratio_pct": 78.3,
@@ -30417,7 +30502,7 @@
       46920,
       49680
      ],
-     "unregistered_count": 230,
+     "unregistered_count": 232,
      "corporate_deal_count": 4,
      "monthly": [
       {
@@ -30488,11 +30573,11 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 8,
+       "count": 10,
        "median_man": 58350.0,
        "min_man": 47700,
        "max_man": 62000,
-       "p25_man": 51000.0,
+       "p25_man": 49975.0,
        "rent_count": 6,
        "rent_median_man": 49500.0,
        "jeonse_ratio_pct": 84.8,
@@ -30522,35 +30607,35 @@
     },
     {
      "label": "김포시",
-     "count": 805,
+     "count": 809,
      "small_sample": false,
-     "median_man": 46000.0,
+     "median_man": 46200.0,
      "min_man": 21000,
      "max_man": 80800,
      "p25_man": 39900.0,
      "p75_man": 58000.0,
-     "rent_count": 1028,
+     "rent_count": 1040,
      "rent_median_man": 34000.0,
-     "jeonse_ratio_pct": 73.9,
+     "jeonse_ratio_pct": 73.6,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 74.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       507,
-      597
+      599
      ],
-     "gap_man": 12000.0,
+     "gap_man": 12200.0,
      "gap_recent_man": 11750.0,
      "median_excl_unregistered_man": 44400.0,
      "fair_band_man": [
-      41400,
-      43700
+      41580,
+      43890
      ],
      "bargain_band_man": [
-      39100,
-      41400
+      39270,
+      41580
      ],
-     "unregistered_count": 392,
+     "unregistered_count": 396,
      "corporate_deal_count": 3,
      "monthly": [
       {
@@ -30587,9 +30672,9 @@
        "min_man": 23000,
        "max_man": 76000,
        "p25_man": 39250.0,
-       "rent_count": 185,
-       "rent_median_man": 34000.0,
-       "jeonse_ratio_pct": 77.3,
+       "rent_count": 186,
+       "rent_median_man": 33500.0,
+       "jeonse_ratio_pct": 76.1,
        "small_sample": false
       },
       {
@@ -30600,7 +30685,7 @@
        "min_man": 25000,
        "max_man": 80800,
        "p25_man": 40125.0,
-       "rent_count": 215,
+       "rent_count": 216,
        "rent_median_man": 34650.0,
        "jeonse_ratio_pct": 72.5,
        "small_sample": false
@@ -30613,7 +30698,7 @@
        "min_man": 23800,
        "max_man": 75500,
        "p25_man": 38400.0,
-       "rent_count": 165,
+       "rent_count": 170,
        "rent_median_man": 33000.0,
        "jeonse_ratio_pct": 73.3,
        "small_sample": false
@@ -30621,14 +30706,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 17,
-       "median_man": 42500.0,
+       "count": 21,
+       "median_man": 47000.0,
        "min_man": 30500,
        "max_man": 62800,
-       "p25_man": 37200.0,
-       "rent_count": 37,
-       "rent_median_man": 35000.0,
-       "jeonse_ratio_pct": 82.4,
+       "p25_man": 39000.0,
+       "rent_count": 42,
+       "rent_median_man": 34500.0,
+       "jeonse_ratio_pct": 73.4,
        "small_sample": false
       }
      ],
@@ -30655,16 +30740,16 @@
     },
     {
      "label": "안양 만안구",
-     "count": 312,
+     "count": 314,
      "small_sample": false,
-     "median_man": 59950.0,
+     "median_man": 59850.0,
      "min_man": 27500,
      "max_man": 154000,
      "p25_man": 48000.0,
      "p75_man": 78500.0,
-     "rent_count": 247,
+     "rent_count": 249,
      "rent_median_man": 47000.0,
-     "jeonse_ratio_pct": 78.4,
+     "jeonse_ratio_pct": 78.5,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 81.1,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -30672,18 +30757,18 @@
       168,
       147
      ],
-     "gap_man": 12950.0,
+     "gap_man": 12850.0,
      "gap_recent_man": 11130.0,
      "median_excl_unregistered_man": 59000.0,
      "fair_band_man": [
-      53955,
-      56952
+      53865,
+      56858
      ],
      "bargain_band_man": [
-      50958,
-      53955
+      50872,
+      53865
      ],
-     "unregistered_count": 155,
+     "unregistered_count": 157,
      "corporate_deal_count": 0,
      "monthly": [
       {
@@ -30741,27 +30826,27 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 36,
-       "median_man": 56400.0,
+       "count": 37,
+       "median_man": 56000.0,
        "min_man": 36500,
        "max_man": 107000,
-       "p25_man": 47300.0,
-       "rent_count": 46,
+       "p25_man": 47900.0,
+       "rent_count": 47,
        "rent_median_man": 50000.0,
-       "jeonse_ratio_pct": 88.7,
+       "jeonse_ratio_pct": 89.3,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 6,
-       "median_man": 57500.0,
+       "count": 7,
+       "median_man": 49000.0,
        "min_man": 39000,
        "max_man": 117000,
-       "p25_man": 43625.0,
-       "rent_count": 16,
-       "rent_median_man": 49225.0,
-       "jeonse_ratio_pct": 85.6,
+       "p25_man": 44750.0,
+       "rent_count": 17,
+       "rent_median_man": 47000.0,
+       "jeonse_ratio_pct": 95.9,
        "small_sample": false
       }
      ],
@@ -30788,14 +30873,14 @@
     },
     {
      "label": "용인 처인구",
-     "count": 464,
+     "count": 468,
      "small_sample": false,
      "median_man": 43000.0,
      "min_man": 15900,
      "max_man": 74500,
      "p25_man": 32500.0,
      "p75_man": 54000.0,
-     "rent_count": 422,
+     "rent_count": 427,
      "rent_median_man": 30000.0,
      "jeonse_ratio_pct": 69.8,
      "jeonse_ratio_pooled_warning": null,
@@ -30816,7 +30901,7 @@
       36550,
       38700
      ],
-     "unregistered_count": 221,
+     "unregistered_count": 225,
      "corporate_deal_count": 15,
      "monthly": [
       {
@@ -30879,7 +30964,7 @@
        "min_man": 19000,
        "max_man": 69900,
        "p25_man": 30375.0,
-       "rent_count": 78,
+       "rent_count": 79,
        "rent_median_man": 32000.0,
        "jeonse_ratio_pct": 79.3,
        "small_sample": false
@@ -30887,14 +30972,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 19,
-       "median_man": 46300.0,
+       "count": 23,
+       "median_man": 45300.0,
        "min_man": 27500,
        "max_man": 67300,
        "p25_man": 35900.0,
-       "rent_count": 23,
-       "rent_median_man": 29400.0,
-       "jeonse_ratio_pct": 63.5,
+       "rent_count": 27,
+       "rent_median_man": 29000.0,
+       "jeonse_ratio_pct": 64.0,
        "small_sample": false
       }
      ],
@@ -30921,14 +31006,14 @@
     },
     {
      "label": "평택시",
-     "count": 1334,
+     "count": 1338,
      "small_sample": false,
      "median_man": 38500.0,
      "min_man": 11000,
      "max_man": 102000,
      "p25_man": 28000.0,
      "p75_man": 55000.0,
-     "rent_count": 1336,
+     "rent_count": 1353,
      "rent_median_man": 25000.0,
      "jeonse_ratio_pct": 64.9,
      "jeonse_ratio_pooled_warning": null,
@@ -30936,7 +31021,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       735,
-      747
+      750
      ],
      "gap_man": 13500.0,
      "gap_recent_man": 13000.0,
@@ -30949,7 +31034,7 @@
       32725,
       34650
      ],
-     "unregistered_count": 631,
+     "unregistered_count": 635,
      "corporate_deal_count": 26,
      "monthly": [
       {
@@ -30999,7 +31084,7 @@
        "min_man": 11900,
        "max_man": 98000,
        "p25_man": 28000.0,
-       "rent_count": 278,
+       "rent_count": 281,
        "rent_median_man": 25200.0,
        "jeonse_ratio_pct": 63.8,
        "small_sample": false
@@ -31012,22 +31097,22 @@
        "min_man": 11000,
        "max_man": 102000,
        "p25_man": 28500.0,
-       "rent_count": 244,
-       "rent_median_man": 26250.0,
-       "jeonse_ratio_pct": 69.1,
+       "rent_count": 248,
+       "rent_median_man": 26125.0,
+       "jeonse_ratio_pct": 68.8,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 43,
-       "median_man": 37500.0,
+       "count": 47,
+       "median_man": 39900.0,
        "min_man": 17000,
        "max_man": 84000,
        "p25_man": 26250.0,
-       "rent_count": 61,
+       "rent_count": 71,
        "rent_median_man": 26000.0,
-       "jeonse_ratio_pct": 69.3,
+       "jeonse_ratio_pct": 65.2,
        "small_sample": false
       }
      ],
@@ -31054,14 +31139,14 @@
     },
     {
      "label": "수원 권선구",
-     "count": 942,
+     "count": 948,
      "small_sample": false,
      "median_man": 55000.0,
      "min_man": 19500,
      "max_man": 98900,
      "p25_man": 43000.0,
      "p75_man": 68000.0,
-     "rent_count": 555,
+     "rent_count": 563,
      "rent_median_man": 39900.0,
      "jeonse_ratio_pct": 72.5,
      "jeonse_ratio_pooled_warning": null,
@@ -31069,7 +31154,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       569,
-      329
+      331
      ],
      "gap_man": 15100.0,
      "gap_recent_man": 15000.0,
@@ -31082,7 +31167,7 @@
       46750,
       49500
      ],
-     "unregistered_count": 469,
+     "unregistered_count": 475,
      "corporate_deal_count": 4,
      "monthly": [
       {
@@ -31106,9 +31191,9 @@
        "min_man": 27400,
        "max_man": 92500,
        "p25_man": 44700.0,
-       "rent_count": 106,
-       "rent_median_man": 38250.0,
-       "jeonse_ratio_pct": 64.3,
+       "rent_count": 107,
+       "rent_median_man": 38000.0,
+       "jeonse_ratio_pct": 63.9,
        "small_sample": false
       },
       {
@@ -31119,9 +31204,9 @@
        "min_man": 27000,
        "max_man": 96000,
        "p25_man": 41300.0,
-       "rent_count": 91,
-       "rent_median_man": 41500.0,
-       "jeonse_ratio_pct": 76.9,
+       "rent_count": 92,
+       "rent_median_man": 41750.0,
+       "jeonse_ratio_pct": 77.3,
        "small_sample": false
       },
       {
@@ -31153,14 +31238,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 22,
-       "median_man": 48400.0,
+       "count": 28,
+       "median_man": 49150.0,
        "min_man": 26000,
        "max_man": 80000,
-       "p25_man": 32625.0,
-       "rent_count": 17,
-       "rent_median_man": 38000.0,
-       "jeonse_ratio_pct": 78.5,
+       "p25_man": 32875.0,
+       "rent_count": 23,
+       "rent_median_man": 40000.0,
+       "jeonse_ratio_pct": 81.4,
        "small_sample": false
       }
      ],
@@ -31186,155 +31271,17 @@
      "lawd_cd": "41113"
     },
     {
-     "label": "화성시",
-     "count": 2203,
-     "small_sample": false,
-     "median_man": 49000.0,
-     "min_man": 14000,
-     "max_man": 184800,
-     "p25_man": 37000.0,
-     "p75_man": 77000.0,
-     "rent_count": 2834,
-     "rent_median_man": 33000.0,
-     "jeonse_ratio_pct": 67.3,
-     "jeonse_ratio_pooled_warning": null,
-     "jeonse_ratio_recent_pct": 66.7,
-     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
-     "jeonse_recent_sample": [
-      1211,
-      1612
-     ],
-     "gap_man": 16000.0,
-     "gap_recent_man": 16500.0,
-     "median_excl_unregistered_man": 43650.0,
-     "fair_band_man": [
-      44100,
-      46550
-     ],
-     "bargain_band_man": [
-      41650,
-      44100
-     ],
-     "unregistered_count": 1253,
-     "corporate_deal_count": 23,
-     "monthly": [
-      {
-       "month": "202607",
-       "complete": true,
-       "count": 449,
-       "median_man": 45000.0,
-       "min_man": 18700,
-       "max_man": 169000,
-       "p25_man": 35500.0,
-       "rent_count": 564,
-       "rent_median_man": 33000.0,
-       "jeonse_ratio_pct": 73.3,
-       "small_sample": false
-      },
-      {
-       "month": "202608",
-       "complete": true,
-       "count": 325,
-       "median_man": 44800.0,
-       "min_man": 14000,
-       "max_man": 165000,
-       "p25_man": 33200.0,
-       "rent_count": 543,
-       "rent_median_man": 32000.0,
-       "jeonse_ratio_pct": 71.4,
-       "small_sample": false
-      },
-      {
-       "month": "202609",
-       "complete": true,
-       "count": 384,
-       "median_man": 52000.0,
-       "min_man": 18500,
-       "max_man": 163500,
-       "p25_man": 37925.0,
-       "rent_count": 461,
-       "rent_median_man": 32500.0,
-       "jeonse_ratio_pct": 62.5,
-       "small_sample": false
-      },
-      {
-       "month": "202610",
-       "complete": true,
-       "count": 502,
-       "median_man": 52750.0,
-       "min_man": 18000,
-       "max_man": 170000,
-       "p25_man": 38000.0,
-       "rent_count": 608,
-       "rent_median_man": 35350.0,
-       "jeonse_ratio_pct": 67.0,
-       "small_sample": false
-      },
-      {
-       "month": "202611",
-       "complete": false,
-       "count": 475,
-       "median_man": 56900.0,
-       "min_man": 18500,
-       "max_man": 184800,
-       "p25_man": 38950.0,
-       "rent_count": 494,
-       "rent_median_man": 35000.0,
-       "jeonse_ratio_pct": 61.5,
-       "small_sample": false
-      },
-      {
-       "month": "202612",
-       "complete": false,
-       "count": 68,
-       "median_man": 51000.0,
-       "min_man": 24900,
-       "max_man": 157000,
-       "p25_man": 40000.0,
-       "rent_count": 164,
-       "rent_median_man": 29700.0,
-       "jeonse_ratio_pct": 58.2,
-       "small_sample": false
-      }
-     ],
-     "trend": {
-      "from": "202607",
-      "to": "202610",
-      "months_used": [
-       "202607",
-       "202608",
-       "202609",
-       "202610"
-      ],
-      "price_change_pct": 17.2,
-      "count_change_pct": 11.8,
-      "jeonse_ratio_change_pp": -6.3,
-      "p25_change_pct": 7.0,
-      "min_change_pct": -3.7,
-      "small_sample_months": []
-     },
-     "trend_basis": "202607~202610 (신고 완결 월)",
-     "trend_warning": null,
-     "name": "화성시",
-     "lawd_cd": [
-      "41591",
-      "41593",
-      "41595",
-      "41597"
-     ]
-    },
-    {
      "label": "고양 일산동구",
-     "count": 345,
+     "count": 347,
      "small_sample": false,
-     "median_man": 58000.0,
+     "median_man": 57800.0,
      "min_man": 23000,
      "max_man": 140700,
      "p25_man": 42500.0,
-     "p75_man": 67700.0,
-     "rent_count": 408,
-     "rent_median_man": 41300.0,
-     "jeonse_ratio_pct": 71.2,
+     "p75_man": 67600.0,
+     "rent_count": 413,
+     "rent_median_man": 41500.0,
+     "jeonse_ratio_pct": 71.8,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 71.2,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -31342,18 +31289,18 @@
       214,
       244
      ],
-     "gap_man": 16700.0,
+     "gap_man": 16300.0,
      "gap_recent_man": 17000.0,
      "median_excl_unregistered_man": 58200.0,
      "fair_band_man": [
-      52200,
-      55100
+      52020,
+      54910
      ],
      "bargain_band_man": [
-      49300,
-      52200
+      49130,
+      52020
      ],
-     "unregistered_count": 175,
+     "unregistered_count": 177,
      "corporate_deal_count": 4,
      "monthly": [
       {
@@ -31416,22 +31363,22 @@
        "min_man": 25200,
        "max_man": 124000,
        "p25_man": 40000.0,
-       "rent_count": 74,
-       "rent_median_man": 39679.5,
-       "jeonse_ratio_pct": 75.4,
+       "rent_count": 76,
+       "rent_median_man": 40000.0,
+       "jeonse_ratio_pct": 76.0,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 7,
-       "median_man": 46250.0,
+       "count": 9,
+       "median_man": 43700.0,
        "min_man": 30000,
        "max_man": 87000,
-       "p25_man": 38000.0,
-       "rent_count": 13,
+       "p25_man": 35000.0,
+       "rent_count": 16,
        "rent_median_man": 42000.0,
-       "jeonse_ratio_pct": 90.8,
+       "jeonse_ratio_pct": 96.1,
        "small_sample": false
       }
      ],
@@ -31457,15 +31404,153 @@
      "lawd_cd": "41285"
     },
     {
+     "label": "화성시",
+     "count": 2220,
+     "small_sample": false,
+     "median_man": 49300.0,
+     "min_man": 14000,
+     "max_man": 184800,
+     "p25_man": 37000.0,
+     "p75_man": 77500.0,
+     "rent_count": 2866,
+     "rent_median_man": 33000.0,
+     "jeonse_ratio_pct": 66.9,
+     "jeonse_ratio_pooled_warning": null,
+     "jeonse_ratio_recent_pct": 66.7,
+     "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
+     "jeonse_recent_sample": [
+      1210,
+      1615
+     ],
+     "gap_man": 16300.0,
+     "gap_recent_man": 16500.0,
+     "median_excl_unregistered_man": 43650.0,
+     "fair_band_man": [
+      44370,
+      46835
+     ],
+     "bargain_band_man": [
+      41905,
+      44370
+     ],
+     "unregistered_count": 1270,
+     "corporate_deal_count": 23,
+     "monthly": [
+      {
+       "month": "202607",
+       "complete": true,
+       "count": 449,
+       "median_man": 45000.0,
+       "min_man": 18700,
+       "max_man": 169000,
+       "p25_man": 35500.0,
+       "rent_count": 564,
+       "rent_median_man": 33000.0,
+       "jeonse_ratio_pct": 73.3,
+       "small_sample": false
+      },
+      {
+       "month": "202608",
+       "complete": true,
+       "count": 325,
+       "median_man": 44800.0,
+       "min_man": 14000,
+       "max_man": 165000,
+       "p25_man": 33200.0,
+       "rent_count": 544,
+       "rent_median_man": 32000.0,
+       "jeonse_ratio_pct": 71.4,
+       "small_sample": false
+      },
+      {
+       "month": "202609",
+       "complete": true,
+       "count": 384,
+       "median_man": 52000.0,
+       "min_man": 18500,
+       "max_man": 163500,
+       "p25_man": 37925.0,
+       "rent_count": 462,
+       "rent_median_man": 32250.0,
+       "jeonse_ratio_pct": 62.0,
+       "small_sample": false
+      },
+      {
+       "month": "202610",
+       "complete": true,
+       "count": 501,
+       "median_man": 53000.0,
+       "min_man": 18000,
+       "max_man": 170000,
+       "p25_man": 38000.0,
+       "rent_count": 609,
+       "rent_median_man": 35700.0,
+       "jeonse_ratio_pct": 67.4,
+       "small_sample": false
+      },
+      {
+       "month": "202611",
+       "complete": false,
+       "count": 477,
+       "median_man": 58000.0,
+       "min_man": 18500,
+       "max_man": 184800,
+       "p25_man": 39000.0,
+       "rent_count": 499,
+       "rent_median_man": 35000.0,
+       "jeonse_ratio_pct": 60.3,
+       "small_sample": false
+      },
+      {
+       "month": "202612",
+       "complete": false,
+       "count": 84,
+       "median_man": 53450.0,
+       "min_man": 24900,
+       "max_man": 157000,
+       "p25_man": 40375.0,
+       "rent_count": 188,
+       "rent_median_man": 30000.0,
+       "jeonse_ratio_pct": 56.1,
+       "small_sample": false
+      }
+     ],
+     "trend": {
+      "from": "202607",
+      "to": "202610",
+      "months_used": [
+       "202607",
+       "202608",
+       "202609",
+       "202610"
+      ],
+      "price_change_pct": 17.8,
+      "count_change_pct": 11.6,
+      "jeonse_ratio_change_pp": -5.9,
+      "p25_change_pct": 7.0,
+      "min_change_pct": -3.7,
+      "small_sample_months": []
+     },
+     "trend_basis": "202607~202610 (신고 완결 월)",
+     "trend_warning": null,
+     "name": "화성시",
+     "lawd_cd": [
+      "41591",
+      "41593",
+      "41595",
+      "41597"
+     ]
+    },
+    {
      "label": "용인 기흥구",
-     "count": 775,
+     "count": 779,
      "small_sample": false,
      "median_man": 60000.0,
      "min_man": 22000,
      "max_man": 158500,
      "p25_man": 44800.0,
-     "p75_man": 76400.0,
-     "rent_count": 1102,
+     "p75_man": 76300.0,
+     "rent_count": 1112,
      "rent_median_man": 43000.0,
      "jeonse_ratio_pct": 71.7,
      "jeonse_ratio_pooled_warning": null,
@@ -31473,7 +31558,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       450,
-      624
+      625
      ],
      "gap_man": 17000.0,
      "gap_recent_man": 17000.0,
@@ -31486,7 +31571,7 @@
       51000,
       54000
      ],
-     "unregistered_count": 462,
+     "unregistered_count": 466,
      "corporate_deal_count": 8,
      "monthly": [
       {
@@ -31523,7 +31608,7 @@
        "min_man": 25000,
        "max_man": 157000,
        "p25_man": 43000.0,
-       "rent_count": 227,
+       "rent_count": 228,
        "rent_median_man": 43000.0,
        "jeonse_ratio_pct": 76.1,
        "small_sample": false
@@ -31549,20 +31634,20 @@
        "min_man": 27500,
        "max_man": 134000,
        "p25_man": 47000.0,
-       "rent_count": 171,
-       "rent_median_man": 45150.0,
-       "jeonse_ratio_pct": 70.0,
+       "rent_count": 173,
+       "rent_median_man": 46000.0,
+       "jeonse_ratio_pct": 71.3,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 33,
+       "count": 37,
        "median_man": 54000.0,
        "min_man": 24000,
        "max_man": 158500,
-       "p25_man": 43000.0,
-       "rent_count": 66,
+       "p25_man": 42500.0,
+       "rent_count": 73,
        "rent_median_man": 44000.0,
        "jeonse_ratio_pct": 81.5,
        "small_sample": false
@@ -31591,16 +31676,16 @@
     },
     {
      "label": "안산 상록구",
-     "count": 158,
+     "count": 162,
      "small_sample": false,
-     "median_man": 47100.0,
+     "median_man": 47600.0,
      "min_man": 23500,
      "max_man": 80000,
-     "p25_man": 38075.0,
+     "p25_man": 38350.0,
      "p75_man": 64425.0,
-     "rent_count": 188,
+     "rent_count": 190,
      "rent_median_man": 30000.0,
-     "jeonse_ratio_pct": 63.7,
+     "jeonse_ratio_pct": 63.0,
      "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
      "jeonse_ratio_recent_pct": 70.5,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -31608,18 +31693,18 @@
       102,
       106
      ],
-     "gap_man": 17100.0,
+     "gap_man": 17600.0,
      "gap_recent_man": 14350.0,
      "median_excl_unregistered_man": 45000.0,
      "fair_band_man": [
-      42390,
-      44745
+      42840,
+      45220
      ],
      "bargain_band_man": [
-      40035,
-      42390
+      40460,
+      42840
      ],
-     "unregistered_count": 85,
+     "unregistered_count": 89,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -31677,28 +31762,28 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 25,
-       "median_man": 45000.0,
+       "count": 26,
+       "median_man": 44250.0,
        "min_man": 31000,
        "max_man": 80000,
        "p25_man": 40000.0,
-       "rent_count": 42,
+       "rent_count": 43,
        "rent_median_man": 30000.0,
-       "jeonse_ratio_pct": 66.7,
+       "jeonse_ratio_pct": 67.8,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 4,
-       "median_man": 38700.0,
+       "count": 7,
+       "median_man": 54000.0,
        "min_man": 36000,
-       "max_man": 64800,
-       "p25_man": 36675.0,
-       "rent_count": 7,
-       "rent_median_man": 40900.0,
-       "jeonse_ratio_pct": 105.7,
-       "small_sample": true
+       "max_man": 67000,
+       "p25_man": 38700.0,
+       "rent_count": 8,
+       "rent_median_man": 39950.0,
+       "jeonse_ratio_pct": 74.0,
+       "small_sample": false
       }
      ],
      "trend": {
@@ -31724,35 +31809,35 @@
     },
     {
      "label": "남양주시",
-     "count": 1832,
+     "count": 1835,
      "small_sample": false,
-     "median_man": 48725.0,
+     "median_man": 48600.0,
      "min_man": 18000,
      "max_man": 139500,
-     "p25_man": 38650.0,
+     "p25_man": 38500.0,
      "p75_man": 70000.0,
-     "rent_count": 2472,
+     "rent_count": 2501,
      "rent_median_man": 30211.0,
-     "jeonse_ratio_pct": 62.0,
+     "jeonse_ratio_pct": 62.2,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 62.9,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       1026,
-      1637
+      1647
      ],
-     "gap_man": 18514.0,
+     "gap_man": 18389.0,
      "gap_recent_man": 17789.0,
      "median_excl_unregistered_man": 48500.0,
      "fair_band_man": [
-      43852,
-      46289
+      43740,
+      46170
      ],
      "bargain_band_man": [
-      41416,
-      43852
+      41310,
+      43740
      ],
-     "unregistered_count": 855,
+     "unregistered_count": 858,
      "corporate_deal_count": 9,
      "monthly": [
       {
@@ -31789,7 +31874,7 @@
        "min_man": 19000,
        "max_man": 120000,
        "p25_man": 39500.0,
-       "rent_count": 776,
+       "rent_count": 781,
        "rent_median_man": 30211.0,
        "jeonse_ratio_pct": 61.0,
        "small_sample": false
@@ -31802,7 +31887,7 @@
        "min_man": 20900,
        "max_man": 125000,
        "p25_man": 37750.0,
-       "rent_count": 479,
+       "rent_count": 484,
        "rent_median_man": 31500.0,
        "jeonse_ratio_pct": 67.0,
        "small_sample": false
@@ -31815,22 +31900,22 @@
        "min_man": 21500,
        "max_man": 120000,
        "p25_man": 36400.0,
-       "rent_count": 314,
-       "rent_median_man": 35075.0,
-       "jeonse_ratio_pct": 76.2,
+       "rent_count": 323,
+       "rent_median_man": 35000.0,
+       "jeonse_ratio_pct": 76.1,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 43,
-       "median_man": 44000.0,
-       "min_man": 24000,
+       "count": 46,
+       "median_man": 42300.0,
+       "min_man": 22000,
        "max_man": 107000,
-       "p25_man": 33600.0,
-       "rent_count": 81,
+       "p25_man": 31250.0,
+       "rent_count": 91,
        "rent_median_man": 36000.0,
-       "jeonse_ratio_pct": 81.8,
+       "jeonse_ratio_pct": 85.1,
        "small_sample": false
       }
      ],
@@ -31857,16 +31942,16 @@
     },
     {
      "label": "안산 단원구",
-     "count": 287,
+     "count": 290,
      "small_sample": false,
-     "median_man": 54000.0,
+     "median_man": 53900.0,
      "min_man": 27000,
      "max_man": 113500,
      "p25_man": 45500.0,
-     "p75_man": 63500.0,
-     "rent_count": 259,
+     "p75_man": 63375.0,
+     "rent_count": 260,
      "rent_median_man": 35000.0,
-     "jeonse_ratio_pct": 64.8,
+     "jeonse_ratio_pct": 64.9,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 64.2,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -31874,18 +31959,18 @@
       168,
       151
      ],
-     "gap_man": 19000.0,
+     "gap_man": 18900.0,
      "gap_recent_man": 19500.0,
      "median_excl_unregistered_man": 50000.0,
      "fair_band_man": [
-      48600,
-      51300
+      48510,
+      51205
      ],
      "bargain_band_man": [
-      45900,
-      48600
+      45815,
+      48510
      ],
-     "unregistered_count": 142,
+     "unregistered_count": 145,
      "corporate_deal_count": 8,
      "monthly": [
       {
@@ -31943,25 +32028,25 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 43,
-       "median_man": 51700.0,
+       "count": 44,
+       "median_man": 51100.0,
        "min_man": 29000,
        "max_man": 102500,
        "p25_man": 43000.0,
        "rent_count": 40,
        "rent_median_man": 34825.0,
-       "jeonse_ratio_pct": 67.4,
+       "jeonse_ratio_pct": 68.2,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 9,
+       "count": 11,
        "median_man": 57000.0,
        "min_man": 31000,
        "max_man": 67800,
-       "p25_man": 48800.0,
-       "rent_count": 11,
+       "p25_man": 46400.0,
+       "rent_count": 12,
        "rent_median_man": 32000.0,
        "jeonse_ratio_pct": 56.1,
        "small_sample": false
@@ -31990,14 +32075,14 @@
     },
     {
      "label": "시흥시",
-     "count": 956,
+     "count": 961,
      "small_sample": false,
      "median_man": 55000.0,
      "min_man": 19000,
      "max_man": 83500,
      "p25_man": 40000.0,
      "p75_man": 61500.0,
-     "rent_count": 858,
+     "rent_count": 866,
      "rent_median_man": 35700.0,
      "jeonse_ratio_pct": 64.9,
      "jeonse_ratio_pooled_warning": null,
@@ -32005,7 +32090,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       564,
-      501
+      502
      ],
      "gap_man": 19300.0,
      "gap_recent_man": 19300.0,
@@ -32018,7 +32103,7 @@
       46750,
       49500
      ],
-     "unregistered_count": 434,
+     "unregistered_count": 439,
      "corporate_deal_count": 7,
      "monthly": [
       {
@@ -32055,7 +32140,7 @@
        "min_man": 23000,
        "max_man": 83500,
        "p25_man": 43500.0,
-       "rent_count": 161,
+       "rent_count": 162,
        "rent_median_man": 35000.0,
        "jeonse_ratio_pct": 62.4,
        "small_sample": false
@@ -32076,27 +32161,27 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 142,
-       "median_man": 55350.0,
+       "count": 143,
+       "median_man": 55700.0,
        "min_man": 25000,
        "max_man": 83500,
-       "p25_man": 39050.0,
-       "rent_count": 144,
-       "rent_median_man": 36625.0,
+       "p25_man": 39200.0,
+       "rent_count": 146,
+       "rent_median_man": 36875.0,
        "jeonse_ratio_pct": 66.2,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 25,
-       "median_man": 47000.0,
-       "min_man": 29000,
+       "count": 29,
+       "median_man": 46000.0,
+       "min_man": 25000,
        "max_man": 63500,
        "p25_man": 38500.0,
-       "rent_count": 32,
-       "rent_median_man": 35875.0,
-       "jeonse_ratio_pct": 76.3,
+       "rent_count": 37,
+       "rent_median_man": 35000.0,
+       "jeonse_ratio_pct": 76.1,
        "small_sample": false
       }
      ],
@@ -32123,14 +32208,14 @@
     },
     {
      "label": "부천시",
-     "count": 961,
+     "count": 965,
      "small_sample": false,
      "median_man": 67500.0,
      "min_man": 26000,
      "max_man": 143500,
      "p25_man": 56500.0,
      "p75_man": 78500.0,
-     "rent_count": 567,
+     "rent_count": 574,
      "rent_median_man": 47000.0,
      "jeonse_ratio_pct": 69.6,
      "jeonse_ratio_pooled_warning": null,
@@ -32151,7 +32236,7 @@
       57375,
       60750
      ],
-     "unregistered_count": 523,
+     "unregistered_count": 527,
      "corporate_deal_count": 6,
      "monthly": [
       {
@@ -32214,7 +32299,7 @@
        "min_man": 26000,
        "max_man": 119000,
        "p25_man": 57000.0,
-       "rent_count": 95,
+       "rent_count": 99,
        "rent_median_man": 45000.0,
        "jeonse_ratio_pct": 68.2,
        "small_sample": false
@@ -32222,12 +32307,12 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 23,
+       "count": 27,
        "median_man": 65200.0,
-       "min_man": 42500,
+       "min_man": 39000,
        "max_man": 118000,
        "p25_man": 55600.0,
-       "rent_count": 33,
+       "rent_count": 36,
        "rent_median_man": 50000.0,
        "jeonse_ratio_pct": 76.7,
        "small_sample": false
@@ -32260,14 +32345,14 @@
     },
     {
      "label": "수원 장안구",
-     "count": 392,
+     "count": 395,
      "small_sample": false,
      "median_man": 63000.0,
      "min_man": 22500,
      "max_man": 157500,
      "p25_man": 50000.0,
-     "p75_man": 85000.0,
-     "rent_count": 275,
+     "p75_man": 84900.0,
+     "rent_count": 280,
      "rent_median_man": 42000.0,
      "jeonse_ratio_pct": 66.7,
      "jeonse_ratio_pooled_warning": null,
@@ -32275,7 +32360,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       225,
-      147
+      150
      ],
      "gap_man": 21000.0,
      "gap_recent_man": 20700.0,
@@ -32288,7 +32373,7 @@
       53550,
       56700
      ],
-     "unregistered_count": 172,
+     "unregistered_count": 175,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -32325,7 +32410,7 @@
        "min_man": 34000,
        "max_man": 153000,
        "p25_man": 49500.0,
-       "rent_count": 46,
+       "rent_count": 49,
        "rent_median_man": 42000.0,
        "jeonse_ratio_pct": 64.9,
        "small_sample": false
@@ -32351,22 +32436,22 @@
        "min_man": 33200,
        "max_man": 154000,
        "p25_man": 54700.0,
-       "rent_count": 54,
-       "rent_median_man": 47500.0,
-       "jeonse_ratio_pct": 66.9,
+       "rent_count": 55,
+       "rent_median_man": 47000.0,
+       "jeonse_ratio_pct": 66.2,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 7,
-       "median_man": 60000.0,
+       "count": 10,
+       "median_man": 59500.0,
        "min_man": 44500,
-       "max_man": 65000,
-       "p25_man": 52350.0,
-       "rent_count": 14,
-       "rent_median_man": 41475.0,
-       "jeonse_ratio_pct": 69.1,
+       "max_man": 67800,
+       "p25_man": 54000.0,
+       "rent_count": 15,
+       "rent_median_man": 42000.0,
+       "jeonse_ratio_pct": 70.6,
        "small_sample": false
       }
      ],
@@ -32393,24 +32478,24 @@
     },
     {
      "label": "고양 덕양구",
-     "count": 836,
+     "count": 839,
      "small_sample": false,
      "median_man": 71000.0,
      "min_man": 20600,
      "max_man": 145500,
-     "p25_man": 53800.0,
-     "p75_man": 87275.0,
-     "rent_count": 822,
-     "rent_median_man": 48300.0,
-     "jeonse_ratio_pct": 68.0,
-     "jeonse_ratio_pooled_warning": null,
+     "p25_man": 53900.0,
+     "p75_man": 87500.0,
+     "rent_count": 831,
+     "rent_median_man": 48000.0,
+     "jeonse_ratio_pct": 67.6,
+     "jeonse_ratio_pooled_warning": "6개월 풀링값. 시점이 섞여 있으므로 jeonse_ratio_recent_pct 를 쓸 것.",
      "jeonse_ratio_recent_pct": 70.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       529,
-      441
+      442
      ],
-     "gap_man": 22700.0,
+     "gap_man": 23000.0,
      "gap_recent_man": 20000.0,
      "median_excl_unregistered_man": 69350.0,
      "fair_band_man": [
@@ -32421,7 +32506,7 @@
       60350,
       63900
      ],
-     "unregistered_count": 458,
+     "unregistered_count": 461,
      "corporate_deal_count": 8,
      "monthly": [
       {
@@ -32458,9 +32543,9 @@
        "min_man": 20800,
        "max_man": 138000,
        "p25_man": 53000.0,
-       "rent_count": 146,
-       "rent_median_man": 48500.0,
-       "jeonse_ratio_pct": 72.9,
+       "rent_count": 147,
+       "rent_median_man": 48000.0,
+       "jeonse_ratio_pct": 72.2,
        "small_sample": false
       },
       {
@@ -32479,27 +32564,27 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 119,
-       "median_man": 65500.0,
+       "count": 120,
+       "median_man": 66375.0,
        "min_man": 20600,
        "max_man": 138000,
-       "p25_man": 52250.0,
-       "rent_count": 181,
+       "p25_man": 52375.0,
+       "rent_count": 182,
        "rent_median_man": 50000.0,
-       "jeonse_ratio_pct": 76.3,
+       "jeonse_ratio_pct": 75.3,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 18,
+       "count": 20,
        "median_man": 62750.0,
        "min_man": 33000,
        "max_man": 119000,
-       "p25_man": 53775.0,
-       "rent_count": 44,
-       "rent_median_man": 47000.0,
-       "jeonse_ratio_pct": 74.9,
+       "p25_man": 55725.0,
+       "rent_count": 51,
+       "rent_median_man": 46000.0,
+       "jeonse_ratio_pct": 73.3,
        "small_sample": false
       }
      ],
@@ -32526,16 +32611,16 @@
     },
     {
      "label": "의왕시",
-     "count": 366,
+     "count": 368,
      "small_sample": false,
-     "median_man": 77900.0,
+     "median_man": 78000.0,
      "min_man": 31500,
      "max_man": 166000,
      "p25_man": 60000.0,
-     "p75_man": 99000.0,
-     "rent_count": 340,
+     "p75_man": 99250.0,
+     "rent_count": 344,
      "rent_median_man": 52000.0,
-     "jeonse_ratio_pct": 66.8,
+     "jeonse_ratio_pct": 66.7,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 67.1,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -32543,18 +32628,18 @@
       195,
       185
      ],
-     "gap_man": 25900.0,
+     "gap_man": 26000.0,
      "gap_recent_man": 25500.0,
      "median_excl_unregistered_man": 78000.0,
      "fair_band_man": [
-      70110,
-      74005
+      70200,
+      74100
      ],
      "bargain_band_man": [
-      66215,
-      70110
+      66300,
+      70200
      ],
-     "unregistered_count": 147,
+     "unregistered_count": 149,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -32612,27 +32697,27 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 51,
-       "median_man": 79000.0,
+       "count": 52,
+       "median_man": 79250.0,
        "min_man": 35000,
        "max_man": 165000,
-       "p25_man": 60750.0,
+       "p25_man": 61125.0,
        "rent_count": 61,
        "rent_median_man": 50000.0,
-       "jeonse_ratio_pct": 63.3,
+       "jeonse_ratio_pct": 63.1,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 6,
-       "median_man": 75900.0,
+       "count": 7,
+       "median_man": 77800.0,
        "min_man": 40800,
        "max_man": 115000,
-       "p25_man": 52250.0,
-       "rent_count": 16,
-       "rent_median_man": 60000.0,
-       "jeonse_ratio_pct": 79.1,
+       "p25_man": 59500.0,
+       "rent_count": 20,
+       "rent_median_man": 56750.0,
+       "jeonse_ratio_pct": 72.9,
        "small_sample": false
       }
      ],
@@ -32659,16 +32744,16 @@
     },
     {
      "label": "수원 영통구",
-     "count": 705,
+     "count": 710,
      "small_sample": false,
-     "median_man": 84400.0,
+     "median_man": 84450.0,
      "min_man": 32500,
      "max_man": 224500,
-     "p25_man": 62000.0,
-     "p75_man": 109500.0,
-     "rent_count": 592,
-     "rent_median_man": 56000.0,
-     "jeonse_ratio_pct": 66.4,
+     "p25_man": 62125.0,
+     "p75_man": 109450.0,
+     "rent_count": 597,
+     "rent_median_man": 55560.0,
+     "jeonse_ratio_pct": 65.8,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 64.0,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -32676,18 +32761,18 @@
       367,
       310
      ],
-     "gap_man": 28400.0,
+     "gap_man": 28890.0,
      "gap_recent_man": 31000.0,
      "median_excl_unregistered_man": 82800.0,
      "fair_band_man": [
-      75960,
-      80180
+      76005,
+      80228
      ],
      "bargain_band_man": [
-      71740,
-      75960
+      71782,
+      76005
      ],
-     "unregistered_count": 365,
+     "unregistered_count": 370,
      "corporate_deal_count": 7,
      "monthly": [
       {
@@ -32750,22 +32835,22 @@
        "min_man": 32500,
        "max_man": 216500,
        "p25_man": 63775.0,
-       "rent_count": 115,
-       "rent_median_man": 57500.0,
-       "jeonse_ratio_pct": 71.4,
+       "rent_count": 117,
+       "rent_median_man": 57000.0,
+       "jeonse_ratio_pct": 70.8,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 16,
-       "median_man": 84250.0,
+       "count": 21,
+       "median_man": 86000.0,
        "min_man": 47500,
        "max_man": 218000,
-       "p25_man": 59000.0,
-       "rent_count": 33,
-       "rent_median_man": 60000.0,
-       "jeonse_ratio_pct": 71.2,
+       "p25_man": 74500.0,
+       "rent_count": 36,
+       "rent_median_man": 56500.0,
+       "jeonse_ratio_pct": 65.7,
        "small_sample": false
       }
      ],
@@ -32925,16 +33010,16 @@
     },
     {
      "label": "광명시",
-     "count": 267,
+     "count": 269,
      "small_sample": false,
-     "median_man": 99500.0,
+     "median_man": 99700.0,
      "min_man": 39000,
      "max_man": 175000,
-     "p25_man": 83750.0,
-     "p75_man": 139100.0,
-     "rent_count": 395,
-     "rent_median_man": 62000.0,
-     "jeonse_ratio_pct": 62.3,
+     "p25_man": 84000.0,
+     "p75_man": 139200.0,
+     "rent_count": 400,
+     "rent_median_man": 61975.0,
+     "jeonse_ratio_pct": 62.2,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 64.9,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -32942,18 +33027,18 @@
       137,
       221
      ],
-     "gap_man": 37500.0,
+     "gap_man": 37725.0,
      "gap_recent_man": 34000.0,
      "median_excl_unregistered_man": 99350.0,
      "fair_band_man": [
-      89550,
-      94525
+      89730,
+      94715
      ],
      "bargain_band_man": [
-      84575,
-      89550
+      84745,
+      89730
      ],
-     "unregistered_count": 123,
+     "unregistered_count": 125,
      "corporate_deal_count": 2,
      "monthly": [
       {
@@ -33011,14 +33096,14 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 47,
-       "median_man": 113850.0,
+       "count": 49,
+       "median_man": 119000.0,
        "min_man": 44300,
        "max_man": 173500,
        "p25_man": 87000.0,
-       "rent_count": 66,
-       "rent_median_man": 64500.0,
-       "jeonse_ratio_pct": 56.7,
+       "rent_count": 67,
+       "rent_median_man": 66000.0,
+       "jeonse_ratio_pct": 55.5,
        "small_sample": false
       },
       {
@@ -33029,9 +33114,9 @@
        "min_man": 47500,
        "max_man": 163500,
        "p25_man": 76375.0,
-       "rent_count": 12,
-       "rent_median_man": 63550.0,
-       "jeonse_ratio_pct": 57.3,
+       "rent_count": 16,
+       "rent_median_man": 59350.0,
+       "jeonse_ratio_pct": 53.5,
        "small_sample": true
       }
      ],
@@ -33058,25 +33143,25 @@
     },
     {
      "label": "안양 동안구",
-     "count": 482,
+     "count": 485,
      "small_sample": false,
      "median_man": 95000.0,
      "min_man": 39500,
      "max_man": 169000,
-     "p25_man": 75125.0,
+     "p25_man": 75500.0,
      "p75_man": 123000.0,
-     "rent_count": 718,
+     "rent_count": 726,
      "rent_median_man": 55000.0,
      "jeonse_ratio_pct": 57.9,
      "jeonse_ratio_pooled_warning": null,
-     "jeonse_ratio_recent_pct": 59.4,
+     "jeonse_ratio_recent_pct": 59.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       246,
-      358
+      359
      ],
      "gap_man": 40000.0,
-     "gap_recent_man": 37450.0,
+     "gap_recent_man": 37250.0,
      "median_excl_unregistered_man": 90750.0,
      "fair_band_man": [
       85500,
@@ -33086,7 +33171,7 @@
       80750,
       85500
      ],
-     "unregistered_count": 216,
+     "unregistered_count": 219,
      "corporate_deal_count": 3,
      "monthly": [
       {
@@ -33123,7 +33208,7 @@
        "min_man": 39500,
        "max_man": 149500,
        "p25_man": 68075.0,
-       "rent_count": 89,
+       "rent_count": 90,
        "rent_median_man": 52500.0,
        "jeonse_ratio_pct": 61.8,
        "small_sample": false
@@ -33144,14 +33229,14 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 84,
-       "median_man": 104000.0,
+       "count": 87,
+       "median_man": 103000.0,
        "min_man": 43700,
        "max_man": 169000,
-       "p25_man": 79500.0,
-       "rent_count": 139,
+       "p25_man": 80500.0,
+       "rent_count": 141,
        "rent_median_man": 57750.0,
-       "jeonse_ratio_pct": 55.5,
+       "jeonse_ratio_pct": 56.1,
        "small_sample": false
       },
       {
@@ -33162,7 +33247,7 @@
        "min_man": 82500,
        "max_man": 82500,
        "p25_man": 82500.0,
-       "rent_count": 44,
+       "rent_count": 49,
        "rent_median_man": 55000.0,
        "jeonse_ratio_pct": 66.7,
        "small_sample": true
@@ -33198,9 +33283,9 @@
      "max_man": 156000,
      "p25_man": 86900.0,
      "p75_man": 117000.0,
-     "rent_count": 180,
-     "rent_median_man": 55550.0,
-     "jeonse_ratio_pct": 57.3,
+     "rent_count": 182,
+     "rent_median_man": 56400.0,
+     "jeonse_ratio_pct": 58.1,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 59.7,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
@@ -33208,7 +33293,7 @@
       75,
       104
      ],
-     "gap_man": 41450.0,
+     "gap_man": 40600.0,
      "gap_recent_man": 39125.0,
      "median_excl_unregistered_man": 93000.0,
      "fair_band_man": [
@@ -33295,8 +33380,8 @@
        "min_man": null,
        "max_man": null,
        "p25_man": null,
-       "rent_count": 12,
-       "rent_median_man": 61000.0,
+       "rent_count": 14,
+       "rent_median_man": 61500.0,
        "jeonse_ratio_pct": null,
        "small_sample": true
       }
@@ -33324,35 +33409,35 @@
     },
     {
      "label": "용인 수지구",
-     "count": 728,
+     "count": 732,
      "small_sample": false,
-     "median_man": 107250.0,
+     "median_man": 107000.0,
      "min_man": 50000,
      "max_man": 199000,
      "p25_man": 90500.0,
      "p75_man": 128000.0,
-     "rent_count": 888,
+     "rent_count": 898,
      "rent_median_man": 60000.0,
-     "jeonse_ratio_pct": 55.9,
+     "jeonse_ratio_pct": 56.1,
      "jeonse_ratio_pooled_warning": null,
      "jeonse_ratio_recent_pct": 55.6,
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
-      377,
-      510
+      378,
+      513
      ],
-     "gap_man": 47250.0,
+     "gap_man": 47000.0,
      "gap_recent_man": 48000.0,
      "median_excl_unregistered_man": 105000.0,
      "fair_band_man": [
-      96525,
-      101888
+      96300,
+      101650
      ],
      "bargain_band_man": [
-      91162,
-      96525
+      90950,
+      96300
      ],
-     "unregistered_count": 364,
+     "unregistered_count": 368,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -33389,7 +33474,7 @@
        "min_man": 75000,
        "max_man": 184000,
        "p25_man": 89850.0,
-       "rent_count": 145,
+       "rent_count": 147,
        "rent_median_man": 60000.0,
        "jeonse_ratio_pct": 61.6,
        "small_sample": false
@@ -33397,25 +33482,25 @@
       {
        "month": "202610",
        "complete": true,
-       "count": 159,
-       "median_man": 115000.0,
+       "count": 160,
+       "median_man": 114750.0,
        "min_man": 50000,
        "max_man": 199000,
        "p25_man": 94000.0,
-       "rent_count": 191,
+       "rent_count": 192,
        "rent_median_man": 60000.0,
-       "jeonse_ratio_pct": 52.2,
+       "jeonse_ratio_pct": 52.3,
        "small_sample": false
       },
       {
        "month": "202611",
        "complete": false,
-       "count": 145,
+       "count": 146,
        "median_man": 107000.0,
        "min_man": 73000,
        "max_man": 190000,
        "p25_man": 92000.0,
-       "rent_count": 164,
+       "rent_count": 166,
        "rent_median_man": 65000.0,
        "jeonse_ratio_pct": 60.7,
        "small_sample": false
@@ -33423,14 +33508,14 @@
       {
        "month": "202612",
        "complete": false,
-       "count": 14,
-       "median_man": 100500.0,
+       "count": 16,
+       "median_man": 96500.0,
        "min_man": 73000,
        "max_man": 182000,
-       "p25_man": 87000.0,
-       "rent_count": 33,
-       "rent_median_man": 65000.0,
-       "jeonse_ratio_pct": 64.7,
+       "p25_man": 89000.0,
+       "rent_count": 38,
+       "rent_median_man": 63000.0,
+       "jeonse_ratio_pct": 65.3,
        "small_sample": false
       }
      ],
@@ -33443,9 +33528,9 @@
        "202609",
        "202610"
       ],
-      "price_change_pct": 8.6,
-      "count_change_pct": -17.2,
-      "jeonse_ratio_change_pp": -3.5,
+      "price_change_pct": 8.4,
+      "count_change_pct": -16.7,
+      "jeonse_ratio_change_pp": -3.4,
       "p25_change_pct": 5.9,
       "min_change_pct": -28.6,
       "small_sample_months": []
@@ -33464,7 +33549,7 @@
      "max_man": 230000,
      "p25_man": 96500.0,
      "p75_man": 150000.0,
-     "rent_count": 288,
+     "rent_count": 289,
      "rent_median_man": 73500.0,
      "jeonse_ratio_pct": 56.8,
      "jeonse_ratio_pooled_warning": null,
@@ -33548,9 +33633,9 @@
        "min_man": 60000,
        "max_man": 200000,
        "p25_man": 102000.0,
-       "rent_count": 40,
-       "rent_median_man": 74750.0,
-       "jeonse_ratio_pct": 55.8,
+       "rent_count": 41,
+       "rent_median_man": 73500.0,
+       "jeonse_ratio_pct": 54.9,
        "small_sample": false
       },
       {
@@ -33590,14 +33675,14 @@
     },
     {
      "label": "하남시",
-     "count": 445,
+     "count": 449,
      "small_sample": false,
      "median_man": 120000.0,
      "min_man": 35700,
      "max_man": 175000,
      "p25_man": 92000.0,
-     "p75_man": 134500.0,
-     "rent_count": 745,
+     "p75_man": 134000.0,
+     "rent_count": 752,
      "rent_median_man": 63000.0,
      "jeonse_ratio_pct": 52.5,
      "jeonse_ratio_pooled_warning": null,
@@ -33605,7 +33690,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       270,
-      432
+      433
      ],
      "gap_man": 57000.0,
      "gap_recent_man": 57500.0,
@@ -33618,7 +33703,7 @@
       102000,
       108000
      ],
-     "unregistered_count": 192,
+     "unregistered_count": 196,
      "corporate_deal_count": 1,
      "monthly": [
       {
@@ -33629,7 +33714,7 @@
        "min_man": 49800,
        "max_man": 174000,
        "p25_man": 90000.0,
-       "rent_count": 137,
+       "rent_count": 138,
        "rent_median_man": 63000.0,
        "jeonse_ratio_pct": 52.5,
        "small_sample": false
@@ -33642,7 +33727,7 @@
        "min_man": 35700,
        "max_man": 175000,
        "p25_man": 92750.0,
-       "rent_count": 149,
+       "rent_count": 150,
        "rent_median_man": 63000.0,
        "jeonse_ratio_pct": 53.4,
        "small_sample": false
@@ -33676,28 +33761,28 @@
       {
        "month": "202611",
        "complete": false,
-       "count": 60,
-       "median_man": 121000.0,
-       "min_man": 66000,
+       "count": 61,
+       "median_man": 120000.0,
+       "min_man": 62000,
        "max_man": 172000,
-       "p25_man": 94375.0,
+       "p25_man": 94000.0,
        "rent_count": 145,
        "rent_median_man": 63000.0,
-       "jeonse_ratio_pct": 52.1,
+       "jeonse_ratio_pct": 52.5,
        "small_sample": false
       },
       {
        "month": "202612",
        "complete": false,
-       "count": 2,
-       "median_man": 115500.0,
+       "count": 5,
+       "median_man": 123000.0,
        "min_man": 79000,
        "max_man": 152000,
-       "p25_man": 97250.0,
-       "rent_count": 31,
-       "rent_median_man": 66150.0,
-       "jeonse_ratio_pct": 57.3,
-       "small_sample": true
+       "p25_man": 120000.0,
+       "rent_count": 36,
+       "rent_median_man": 68500.0,
+       "jeonse_ratio_pct": 55.7,
+       "small_sample": false
       }
      ],
      "trend": {
@@ -33730,7 +33815,7 @@
      "max_man": 285000,
      "p25_man": 158750.0,
      "p75_man": 215000.0,
-     "rent_count": 774,
+     "rent_count": 779,
      "rent_median_man": 75000.0,
      "jeonse_ratio_pct": 39.7,
      "jeonse_ratio_pooled_warning": null,
@@ -33738,7 +33823,7 @@
      "jeonse_recent_basis": "202608~202610 (신고 완결 월)",
      "jeonse_recent_sample": [
       121,
-      432
+      434
      ],
      "gap_man": 113750.0,
      "gap_recent_man": 111500.0,
@@ -33801,9 +33886,9 @@
        "min_man": 95000,
        "max_man": 260000,
        "p25_man": 164000.0,
-       "rent_count": 155,
-       "rent_median_man": 77000.0,
-       "jeonse_ratio_pct": 40.5,
+       "rent_count": 157,
+       "rent_median_man": 76650.0,
+       "jeonse_ratio_pct": 40.3,
        "small_sample": false
       },
       {
@@ -33814,7 +33899,7 @@
        "min_man": 100000,
        "max_man": 264500,
        "p25_man": 162375.0,
-       "rent_count": 134,
+       "rent_count": 135,
        "rent_median_man": 80000.0,
        "jeonse_ratio_pct": 41.3,
        "small_sample": false
@@ -33827,9 +33912,9 @@
        "min_man": 174000,
        "max_man": 252000,
        "p25_man": 197000.0,
-       "rent_count": 39,
-       "rent_median_man": 75000.0,
-       "jeonse_ratio_pct": 34.1,
+       "rent_count": 41,
+       "rent_median_man": 75600.0,
+       "jeonse_ratio_pct": 34.4,
        "small_sample": true
       }
      ],
@@ -33844,7 +33929,7 @@
       ],
       "price_change_pct": 1.5,
       "count_change_pct": -34.4,
-      "jeonse_ratio_change_pp": 1.2,
+      "jeonse_ratio_change_pp": 1.0,
       "p25_change_pct": 8.3,
       "min_change_pct": 2.7,
       "small_sample_months": []
@@ -33863,7 +33948,7 @@
      "max_man": 280000,
      "p25_man": 218250.0,
      "p75_man": 254500.0,
-     "rent_count": 212,
+     "rent_count": 213,
      "rent_median_man": 100000.0,
      "jeonse_ratio_pct": 40.8,
      "jeonse_ratio_pooled_warning": null,
@@ -33947,9 +34032,9 @@
        "min_man": 183000,
        "max_man": 266000,
        "p25_man": 216000.0,
-       "rent_count": 48,
-       "rent_median_man": 100500.0,
-       "jeonse_ratio_pct": 40.9,
+       "rent_count": 49,
+       "rent_median_man": 100000.0,
+       "jeonse_ratio_pct": 40.7,
        "small_sample": false
       },
       {
@@ -33991,171 +34076,171 @@
    "gap_rank": [
     {
      "name": "이천시",
-     "gap_man": 6750.0,
-     "jeonse_ratio_pct": 79.5,
+     "gap_man": 7000.0,
+     "jeonse_ratio_pct": 78.8,
      "median_man": 33000.0,
-     "count": 372
+     "count": 373
     },
     {
      "name": "파주시",
      "gap_man": 8500.0,
      "jeonse_ratio_pct": 78.8,
      "median_man": 40000.0,
-     "count": 938
+     "count": 943
     },
     {
      "name": "고양 일산서구",
      "gap_man": 8850.0,
      "jeonse_ratio_pct": 78.4,
      "median_man": 41000.0,
-     "count": 395
+     "count": 398
     },
     {
      "name": "광주시",
-     "gap_man": 8900.0,
+     "gap_man": 8925.0,
      "jeonse_ratio_pct": 78.8,
-     "median_man": 41900.0,
-     "count": 762
+     "median_man": 42000.0,
+     "count": 763
     },
     {
      "name": "의정부시",
-     "gap_man": 10000.0,
-     "jeonse_ratio_pct": 75.9,
+     "gap_man": 10500.0,
+     "jeonse_ratio_pct": 74.7,
      "median_man": 41500.0,
-     "count": 776
+     "count": 782
     },
     {
      "name": "오산시",
      "gap_man": 11700.0,
      "jeonse_ratio_pct": 72.6,
      "median_man": 42700.0,
-     "count": 771
+     "count": 773
     },
     {
      "name": "군포시",
      "gap_man": 12000.0,
      "jeonse_ratio_pct": 78.3,
      "median_man": 55200.0,
-     "count": 383
+     "count": 385
     },
     {
      "name": "김포시",
-     "gap_man": 12000.0,
-     "jeonse_ratio_pct": 73.9,
-     "median_man": 46000.0,
-     "count": 805
+     "gap_man": 12200.0,
+     "jeonse_ratio_pct": 73.6,
+     "median_man": 46200.0,
+     "count": 809
     },
     {
      "name": "안양 만안구",
-     "gap_man": 12950.0,
-     "jeonse_ratio_pct": 78.4,
-     "median_man": 59950.0,
-     "count": 312
+     "gap_man": 12850.0,
+     "jeonse_ratio_pct": 78.5,
+     "median_man": 59850.0,
+     "count": 314
     },
     {
      "name": "용인 처인구",
      "gap_man": 13000.0,
      "jeonse_ratio_pct": 69.8,
      "median_man": 43000.0,
-     "count": 464
+     "count": 468
     },
     {
      "name": "평택시",
      "gap_man": 13500.0,
      "jeonse_ratio_pct": 64.9,
      "median_man": 38500.0,
-     "count": 1334
+     "count": 1338
     },
     {
      "name": "수원 권선구",
      "gap_man": 15100.0,
      "jeonse_ratio_pct": 72.5,
      "median_man": 55000.0,
-     "count": 942
-    },
-    {
-     "name": "화성시",
-     "gap_man": 16000.0,
-     "jeonse_ratio_pct": 67.3,
-     "median_man": 49000.0,
-     "count": 2203
+     "count": 948
     },
     {
      "name": "고양 일산동구",
-     "gap_man": 16700.0,
-     "jeonse_ratio_pct": 71.2,
-     "median_man": 58000.0,
-     "count": 345
+     "gap_man": 16300.0,
+     "jeonse_ratio_pct": 71.8,
+     "median_man": 57800.0,
+     "count": 347
+    },
+    {
+     "name": "화성시",
+     "gap_man": 16300.0,
+     "jeonse_ratio_pct": 66.9,
+     "median_man": 49300.0,
+     "count": 2220
     },
     {
      "name": "용인 기흥구",
      "gap_man": 17000.0,
      "jeonse_ratio_pct": 71.7,
      "median_man": 60000.0,
-     "count": 775
+     "count": 779
     },
     {
      "name": "안산 상록구",
-     "gap_man": 17100.0,
-     "jeonse_ratio_pct": 63.7,
-     "median_man": 47100.0,
-     "count": 158
+     "gap_man": 17600.0,
+     "jeonse_ratio_pct": 63.0,
+     "median_man": 47600.0,
+     "count": 162
     },
     {
      "name": "남양주시",
-     "gap_man": 18514.0,
-     "jeonse_ratio_pct": 62.0,
-     "median_man": 48725.0,
-     "count": 1832
+     "gap_man": 18389.0,
+     "jeonse_ratio_pct": 62.2,
+     "median_man": 48600.0,
+     "count": 1835
     },
     {
      "name": "안산 단원구",
-     "gap_man": 19000.0,
-     "jeonse_ratio_pct": 64.8,
-     "median_man": 54000.0,
-     "count": 287
+     "gap_man": 18900.0,
+     "jeonse_ratio_pct": 64.9,
+     "median_man": 53900.0,
+     "count": 290
     },
     {
      "name": "시흥시",
      "gap_man": 19300.0,
      "jeonse_ratio_pct": 64.9,
      "median_man": 55000.0,
-     "count": 956
+     "count": 961
     },
     {
      "name": "부천시",
      "gap_man": 20500.0,
      "jeonse_ratio_pct": 69.6,
      "median_man": 67500.0,
-     "count": 961
+     "count": 965
     },
     {
      "name": "수원 장안구",
      "gap_man": 21000.0,
      "jeonse_ratio_pct": 66.7,
      "median_man": 63000.0,
-     "count": 392
+     "count": 395
     },
     {
      "name": "고양 덕양구",
-     "gap_man": 22700.0,
-     "jeonse_ratio_pct": 68.0,
+     "gap_man": 23000.0,
+     "jeonse_ratio_pct": 67.6,
      "median_man": 71000.0,
-     "count": 836
+     "count": 839
     },
     {
      "name": "의왕시",
-     "gap_man": 25900.0,
-     "jeonse_ratio_pct": 66.8,
-     "median_man": 77900.0,
-     "count": 366
+     "gap_man": 26000.0,
+     "jeonse_ratio_pct": 66.7,
+     "median_man": 78000.0,
+     "count": 368
     },
     {
      "name": "수원 영통구",
-     "gap_man": 28400.0,
-     "jeonse_ratio_pct": 66.4,
-     "median_man": 84400.0,
-     "count": 705
+     "gap_man": 28890.0,
+     "jeonse_ratio_pct": 65.8,
+     "median_man": 84450.0,
+     "count": 710
     },
     {
      "name": "수원 팔달구",
@@ -34166,31 +34251,31 @@
     },
     {
      "name": "광명시",
-     "gap_man": 37500.0,
-     "jeonse_ratio_pct": 62.3,
-     "median_man": 99500.0,
-     "count": 267
+     "gap_man": 37725.0,
+     "jeonse_ratio_pct": 62.2,
+     "median_man": 99700.0,
+     "count": 269
     },
     {
      "name": "안양 동안구",
      "gap_man": 40000.0,
      "jeonse_ratio_pct": 57.9,
      "median_man": 95000.0,
-     "count": 482
+     "count": 485
     },
     {
      "name": "성남 중원구",
-     "gap_man": 41450.0,
-     "jeonse_ratio_pct": 57.3,
+     "gap_man": 40600.0,
+     "jeonse_ratio_pct": 58.1,
      "median_man": 97000.0,
      "count": 147
     },
     {
      "name": "용인 수지구",
-     "gap_man": 47250.0,
-     "jeonse_ratio_pct": 55.9,
-     "median_man": 107250.0,
-     "count": 728
+     "gap_man": 47000.0,
+     "jeonse_ratio_pct": 56.1,
+     "median_man": 107000.0,
+     "count": 732
     },
     {
      "name": "성남 수정구",
@@ -34204,7 +34289,7 @@
      "gap_man": 57000.0,
      "jeonse_ratio_pct": 52.5,
      "median_man": 120000.0,
-     "count": 445
+     "count": 449
     },
     {
      "name": "성남 분당구",
